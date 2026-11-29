@@ -15,6 +15,7 @@ function initNav(){
     burger.classList.remove('open');
     links.classList.remove('open');
     burger.setAttribute('aria-expanded', 'false');
+    burger.setAttribute('aria-label', 'Ouvrir le menu');
   };
 
   burger.addEventListener('click', () => {
@@ -22,6 +23,7 @@ function initNav(){
     burger.classList.toggle('open', open);
     links.classList.toggle('open', open);
     burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
   });
 
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', close));

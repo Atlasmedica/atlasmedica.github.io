@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dialysemed — Suivi de dialyse</title>
+<meta name="description" content="Dialysemed : suivi des patients dialysés, échéances de sérologie et d'échodoppler, filtres, stratification et dose d'Unalpha dans une interface française.">
+<meta name="theme-color" content="#060a14">
+<meta property="og:title" content="Dialysemed — Suivi de dialyse">
+<meta property="og:image" content="assets/screenshots/dialysmed-tableau-de-bord.jpg">
+<link rel="canonical" href="https://atlasmedica.github.io/dialysmed.html">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="products.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="ATLAS SUITE — retour à l’accueil">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.2 10 2.4-6H22"/></svg>
+      </span>
+      <span class="logo-text">ATLAS<span>SUITE</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="atlasmedica.html">AtlasMedica</a>
+      <a href="atlasclinic.html">AtlasClinic</a>
+      <a href="dialysmed.html" class="is-active" aria-current="page">Dialysemed</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">Demander une démo</a>
+      <button class="nav-burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section product-hero">
+    <div class="container product-hero-grid">
+      <div class="reveal">
+        <span class="badge"><span class="badge-dot"></span> Volet 3 sur 3</span>
+        <h1>Dialysemed, <span class="grad-text">le suivi de dialyse</span> sans tableur.</h1>
+        <p class="product-lead">Une interface française pour le suivi des patients dialysés : recherche, filtres par groupe et par statut, compteurs d'échéances et thème clair ou sombre. Les règles de date, de stratification et de dose d'Unalpha sont portées par une bibliothèque Rust dédiée.</p>
+        <div class="product-actions">
+          <a href="mailto:atlasmedica.group@gmail.com?subject=Demande%20de%20d%C3%A9monstration%20Dialysemed" class="btn btn-primary btn-lg">Voir une démonstration</a>
+          <a href="index.html" class="btn btn-ghost btn-lg">Les trois volets</a>
+        </div>
+      </div>
+      <figure class="window reveal">
+        <div class="window-bar">
+          <span class="win-dot"></span><span class="win-dot"></span><span class="win-dot"></span>
+          <span class="window-title">Dialysemed — Tableau de bord</span>
+        </div>
+        <img src="assets/screenshots/dialysmed-tableau-de-bord.jpg" width="1000" height="700" alt="Tableau de bord Dialysemed : patients, groupes et échéances" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">Fonctions</span>
+        <h2>L'essentiel du suivi, <span class="grad-text">en un regard</span></h2>
+        <p>Une lecture rapide des échéances et de l'état de chaque patient, avant d'ouvrir un dossier.</p>
+      </div>
+      <div class="product-points reveal">
+        <div class="product-point"><b>Recherche et filtres</b>Recherche par nom, filtres par groupe DMJ / SLM et par niveau.</div>
+        <div class="product-point"><b>Échéances</b>Jours restants pour la sérologie et l'échodoppler.</div>
+        <div class="product-point"><b>Stratification</b>À jour, à renouveler, expiré ou non renseigné.</div>
+        <div class="product-point"><b>Dose d'Unalpha</b>Calcul reproduisant les règles du tableur d'origine.</div>
+        <div class="product-point"><b>Thème clair / sombre</b>Le choix est mémorisé sur le poste.</div>
+        <div class="product-point"><b>Accès protégé</b>Connexion demandée avant l'ouverture du tableau de bord.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">Écrans réels</span>
+        <h2>Parcourez <span class="grad-text">l'interface</span></h2>
+        <p>Quatre vues de l'application, avec des enregistrements de démonstration clairement identifiés.</p>
+      </div>
+      <div class="product-gallery">
+        <button class="shot reveal" type="button" data-full="assets/screenshots/dialysmed-connexion-sqlite.jpg" data-caption="Dialysemed — connexion, base SQLite locale">
+          <span class="shot-media"><img src="assets/screenshots/dialysmed-connexion-sqlite.jpg" width="1200" height="790" alt="Écran de connexion Dialysemed, version Rust/Tauri, base SQLite locale" loading="lazy"></span>
+          <span class="shot-meta"><span class="shot-step">01</span><span class="shot-text"><b>Connexion</b><small>Accès contrôlé par la base SQLite locale, avant toute donnée.</small></span></span>
+        </button>
+        <button class="shot reveal" type="button" data-full="assets/screenshots/dialysmed-tableau-de-bord.jpg" data-caption="Dialysemed — tableau de bord, thème clair">
+          <span class="shot-media"><img src="assets/screenshots/dialysmed-tableau-de-bord.jpg" width="1000" height="700" alt="Tableau de bord Dialysemed en thème clair" loading="lazy"></span>
+          <span class="shot-meta"><span class="shot-step">02</span><span class="shot-text"><b>Tableau de bord</b><small>Compteurs, recherche, groupes et liste des patients.</small></span></span>
+        </button>
+        <button class="shot reveal" type="button" data-full="assets/screenshots/dialysmed-suivi.jpg" data-caption="Dialysemed — filtre sur les patients expirés">
+          <span class="shot-media"><img src="assets/screenshots/dialysmed-suivi.jpg" width="1000" height="700" alt="Suivi Dialysemed avec filtre sur les échéances expirées" loading="lazy"></span>
+          <span class="shot-meta"><span class="shot-step">03</span><span class="shot-text"><b>Suivi ciblé</b><small>Filtrer pour préparer les renouvellements.</small></span></span>
+        </button>
+        <button class="shot reveal" type="button" data-full="assets/screenshots/dialysmed-connexion-sombre.jpg" data-caption="Dialysemed — connexion, thème sombre">
+          <span class="shot-media"><img src="assets/screenshots/dialysmed-connexion-sombre.jpg" width="1129" height="635" alt="Écran de connexion Dialysemed en thème sombre" loading="lazy"></span>
+          <span class="shot-meta"><span class="shot-step">04</span><span class="shot-text"><b>Mode sombre</b><small>Le même accès, adapté aux longues sessions.</small></span></span>
+        </button>
+      </div>
+      <p class="product-gallery-note">Cliquez sur une capture pour l'agrandir. Captures de la version Rust/Tauri. Enregistrements fictifs de démonstration, aucune donnée patient réelle.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">Continuer</span>
+        <h2>Explorer les <span class="grad-text">autres volets</span></h2>
+      </div>
+      <div class="hub-grid hub-grid--two reveal">
+        <a class="hub-card" href="atlasmedica.html">
+          <span class="hub-card-media"><img src="assets/screenshots/tableau-de-bord.jpg" width="1000" height="700" alt="Tableau de bord AtlasMedica" loading="lazy"></span>
+          <span class="hub-card-body"><span class="hub-tag">Cabinet médical</span><strong class="hub-title">AtlasMedica</strong><span class="hub-desc">Du rendez-vous à l'ordonnance.</span><span class="hub-open">Ouvrir AtlasMedica <span aria-hidden="true">→</span></span></span>
+        </a>
+        <a class="hub-card" href="atlasclinic.html">
+          <span class="hub-card-media"><img src="assets/screenshots/atlasclinic-tableau-de-bord.jpg" width="1000" height="700" alt="Tableau de bord AtlasClinic" loading="lazy"></span>
+          <span class="hub-card-body"><span class="hub-tag">Clinique multidisciplinaire</span><strong class="hub-title">AtlasClinic</strong><span class="hub-desc">Dossier unique, spécialités et centres de soins.</span><span class="hub-open">Explorer AtlasClinic <span aria-hidden="true">→</span></span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="kicker">Contact</span>
+        <h2>Parlons de <span class="grad-text">votre cabinet</span></h2>
+        <p>Dites-nous votre structure : nous vous proposons l'offre adaptée et une démonstration personnalisée de la version 2.0.</p>
+        <ul class="contact-list">
+          <li><span class="c-ico" aria-hidden="true">✉</span> atlasmedica.group@gmail.com</li>
+          <li><span class="c-ico" aria-hidden="true">◷</span> Réponse sous 24 h ouvrées</li>
+          <li><span class="c-ico" aria-hidden="true">✓</span> Accompagnement à l'installation</li>
+        </ul>
+        <a class="btn btn-whatsapp" id="waInline" href="https://wa.me/213770871850" target="_blank" rel="noopener">Discuter sur WhatsApp</a>
+      </div>
+      <form class="contact-form reveal" id="contactForm" name="contact" method="POST" action="https://formsubmit.co/atlasmedica.group@gmail.com">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field">
+          <label for="cname">Nom complet</label>
+          <input id="cname" name="nom" type="text" placeholder="Dr …" required>
+        </div>
+        <div class="field">
+          <label for="cemail">Email</label>
+          <input id="cemail" name="email" type="email" placeholder="vous@cabinet.dz" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="cphone">Téléphone</label>
+            <input id="cphone" name="telephone" type="tel" placeholder="05 XX XX XX XX">
+          </div>
+          <div class="field">
+            <label for="coffer">Offre</label>
+            <select id="coffer" name="offre">
+              <option>EXTRA</option>
+              <option>FULL OPTION</option>
+              <option>LICENCE À VIE</option>
+              <option>FULL CONTROL</option>
+              <option>Essai 7 jours</option>
+              <option>Édition Secrétaire</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="cmsg">Message</label>
+          <textarea id="cmsg" name="message" rows="4" placeholder="Parlez-nous de votre cabinet…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Envoyer la demande</button>
+        <p class="form-ok" id="formOk" aria-live="polite">✓ Merci ! Nous revenons vers vous sous 24 h.</p>
+        <p class="form-err" id="formErr" aria-live="polite">✗ L'envoi a échoué. Réessayez ou écrivez-nous sur <a id="formWa" href="https://wa.me/213770871850" target="_blank" rel="noopener">WhatsApp</a>.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.2 10 2.4-6H22"/></svg></span><span class="logo-text">ATLAS<span>SUITE</span></span></a>
+      <p>La suite logicielle ATLAS : trois volets pour trois métiers de santé.</p>
+    </div>
+    <div class="footer-col"><h3>Les volets</h3><a href="atlasmedica.html">AtlasMedica</a><a href="atlasclinic.html">AtlasClinic</a><a href="dialysmed.html" aria-current="page">Dialysemed</a></div>
+    <div class="footer-col"><h3>Retour</h3><a href="index.html">Accueil de la suite</a><a href="promo.html" target="_blank" rel="noopener">Présentation animée</a></div>
+    <div class="footer-col"><h3>Contact</h3><a href="mailto:atlasmedica.group@gmail.com">atlasmedica.group@gmail.com</a><span>Algérie — assistance à distance</span><a href="https://wa.me/213770871850" rel="noopener" target="_blank">WhatsApp</a></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 ATLAS — Tous droits réservés.</span><span class="footer-version">Dialysemed 0.1.0 — en cours</span></div>
+</footer>
+
+<a href="#" class="wa-float" id="waBtn" aria-label="Discuter sur WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true">
+    <path d="M16.04 3C8.94 3 3.19 8.75 3.19 15.85c0 2.35.68 4.62 1.97 6.6L3.05 29l6.68-1.75a12.9 12.9 0 0 0 6.3 1.61h.01c7.09 0 12.85-5.75 12.85-12.85 0-3.43-1.34-6.66-3.76-9.09A12.76 12.76 0 0 0 16.04 3Zm0 23.62h-.01c-2.02 0-4-.54-5.74-1.57l-.41-.24-3.96 1.04 1.06-3.86-.27-.43a10.62 10.62 0 0 1-1.63-5.71C5.08 9.9 10 5 16.04 5c3.12 0 6.05 1.22 8.26 3.43a11.72 11.72 0 0 1 3.42 8.27c-.01 6.05-4.93 10.92-9.68 10.92Zm5.62-8.2c-.31-.16-1.83-.9-2.12-1.01-.28-.11-.49-.16-.7.16-.2.31-.79 1.01-.97 1.21-.18.2-.36.23-.67.08-.31-.16-1.31-.48-2.5-1.54a9.34 9.34 0 0 1-1.73-2.15c-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.54.16-.18.21-.31.31-.51.1-.2.05-.38-.03-.53-.08-.16-.7-1.68-.95-2.3-.25-.6-.51-.52-.7-.53h-.6c-.2 0-.53.08-.81.38-.28.31-1.06 1.04-1.06 2.53s1.08 2.93 1.24 3.14c.15.2 2.13 3.26 5.17 4.57.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.83-.75 2.09-1.47.25-.72.25-1.34.18-1.47-.08-.13-.28-.21-.59-.37Z"/>
+  </svg>
+  <span class="wa-tip">Discuter sur WhatsApp</span>
+</a>
+
+<dialog class="lightbox" id="lightbox" aria-label="Aperçu de la capture">
+  <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Fermer">×</button>
+  <img id="lightboxImg" src="" alt="">
+  <p class="lightbox-caption" id="lightboxCaption"></p>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>

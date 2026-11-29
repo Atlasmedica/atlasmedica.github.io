@@ -1,0 +1,137 @@
+/* ==========================================================================
+   Suite ATLAS — hub des trois volets et pages produits secondaires
+   S'ajoute à style.css sans modifier le volet AtlasMedica.
+   ========================================================================== */
+
+.hub-hero,
+.product-hero {
+  padding-top: clamp(8.5rem, 13vw, 11.5rem);
+}
+
+.hub-intro { max-width: 780px; }
+.hub-intro p { font-size: 1.08rem; }
+
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+  margin-top: 3.2rem;
+}
+.hub-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.hub-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+.hub-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(6, 182, 212, 0.45);
+  background: var(--panel-strong);
+}
+.hub-card:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+
+.hub-card-media {
+  display: block;
+  aspect-ratio: 10 / 7;
+  overflow: hidden;
+  background: #0a1020;
+  border-bottom: 1px solid var(--border);
+}
+.hub-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+  transition: transform 0.45s ease;
+}
+.hub-card:hover .hub-card-media img { transform: scale(1.035); }
+
+.hub-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 1.45rem 1.5rem 1.6rem;
+}
+.hub-tag {
+  align-self: flex-start;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  border-radius: 999px;
+  color: #7dd3fc;
+  background: rgba(6, 182, 212, 0.08);
+  font-family: var(--font-head);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.hub-title {
+  font-family: var(--font-head);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.hub-desc { color: var(--muted); font-size: 0.92rem; line-height: 1.6; }
+.hub-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.55rem;
+  color: var(--cyan);
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 0.93rem;
+}
+.hub-open span { transition: transform 0.2s ease; }
+.hub-card:hover .hub-open span { transform: translateX(5px); }
+
+.product-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+.product-hero h1 { font-size: clamp(2.3rem, 4.8vw, 3.7rem); }
+.product-lead { margin-top: 1.3rem; color: var(--muted); font-size: 1.08rem; max-width: 34rem; }
+.product-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.9rem; }
+.product-hero .window img { border-radius: 0 0 12px 12px; }
+
+.product-points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.6rem;
+}
+.product-point {
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.024);
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.product-point b { display: block; color: var(--text); font-family: var(--font-head); margin-bottom: 0.25rem; }
+
+.product-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
+.product-gallery .shot-media img { width: 100%; height: auto; }
+.product-gallery-note { text-align: center; color: var(--muted-2); font-size: 0.9rem; margin-top: 2.4rem; }
+
+.nav-links a.is-active { color: #fff; }
+.nav-links a.is-active::after { width: 100%; }
+
+.footer a[aria-current="page"] { color: var(--cyan); }
+
+@media (max-width: 920px) {
+  .hub-grid,
+  .product-hero-grid,
+  .product-points,
+  .product-gallery { grid-template-columns: minmax(0, 1fr); }
+  .hub-card-media { aspect-ratio: 16 / 10; }
+}
