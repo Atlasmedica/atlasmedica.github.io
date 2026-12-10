@@ -202,7 +202,7 @@ window.ATLAS_I18N = {
     "843c2b03": "Dialysemed — Dashboard",
     "855104a8": "Dialysemed — filter on expired patients",
     "862016c3": "Switch in one click from the header or settings",
-    "863b3199": "Charting at the chairside, <span class=\"grad-text\">without retyping</span>",
+    "863b3199": "Charting at the bedside, <span class=\"grad-text\">without retyping</span>",
     "8799b8f9": "The practice with a reception desk",
     "89ac4e78": "<b>Administration</b>Accounts, roles, active modules and audit log.",
     "89e0e538": "From start-up to prescription: a calmer interface for the doctor and the reception desk. Version 2.0 available.",
