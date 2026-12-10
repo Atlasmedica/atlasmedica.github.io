@@ -1,0 +1,233 @@
+789df2f1	<span class="badge-dot"></span> Product 1 of 3
+fd5ef4e6	AtlasMedica, <span class="grad-text">the medical practice</span> at a glance.
+68cb2294	Version 2.0 available. Patient records, appointments, consultations and prescriptions in one clear interface, designed for doctors and secretarial staff alike.
+b214b8a1	See a demo
+4b46076e	The three products
+a31e0b22	AtlasMedica — Dashboard
+b059b572	knowledge entries
+c2ada8a7	decision trees
+02cca884	clinical scores
+e84c64ab	interface languages
+5ccdf510	Overview
+a8dc6f71	From start-up to <span class="grad-text">prescription</span>
+9db249a2	Eight real screens, no mock-ups: this is the path of a consultation in ATLASMEDICA 2.0.
+d794eab0	<span class="shot-step">01</span><span class="shot-text"><b>Start-up</b><small>A sober, fast way in.</small></span>
+9e76db38	<span class="shot-step">02</span><span class="shot-text"><b>Sign-in</b><small>Secure access, language and practice profile.</small></span>
+fa1d6e89	<span class="shot-step">03</span><span class="shot-text"><b>Dashboard</b><small>Today's appointments, activity and indicators.</small></span>
+c5980a49	<span class="shot-step">04</span><span class="shot-text"><b>Patients</b><small>Search, filters, QR code and record in one click.</small></span>
+97550a95	<span class="shot-step">05</span><span class="shot-text"><b>Patient record</b><small>The complete summary, readable at a glance.</small></span>
+f1554551	<span class="shot-step">06</span><span class="shot-text"><b>Appointments</b><small>Shared schedule and statuses updated live.</small></span>
+30d6d242	<span class="shot-step">07</span><span class="shot-text"><b>Consultation</b><small>Clinical examination, scores and history together.</small></span>
+ad113bcc	<span class="shot-step">08</span><span class="shot-text"><b>Prescription</b><small>Prescriptions, dosage and immediate printing.</small></span>
+0db8a79a	Each screen comes from the real application, version 2.0. <a href="promo.html" target="_blank" rel="noopener">Watch the animated presentation ↗</a>
+2ed1da1b	Visual comfort
+54c16bdf	A <span class="grad-text">light theme</span>, made for daylight
+b0d828c5	The light in the practice changes through the day. ATLASMEDICA offers a dark and a light theme, without losing your palette or the screen layout.
+862016c3	Switch in one click from the header or settings
+3d001f99	Contrast checked on tables, forms and prescriptions
+ed656121	Choice remembered on the workstation, like the palette and language
+f7ca99bf	Dashboard — light theme, Atlas Blue palette
+dce5eefd	Modules
+019e9f7a	The whole practice, <span class="grad-text">without clutter</span>
+b50508c0	Modules that follow the real flow of a consulting day, from the first appointment to the report.
+d2a0942e	Patient record
+3aeac5ab	History, allergies, current treatments, vitals and patient QR code. A clear summary every time you open a record.
+54a0e562	Appointments
+51bbe458	Today's schedule, statuses, patient calling and waiting list. Reception and doctor work on the same schedule.
+4d0367f5	Consultation
+0ac86c2d	Reason, symptoms, examination, diagnosis, vitals and clinical scores. Everything is saved in one place, with no double entry.
+a2dce503	Prescription
+c31b6413	Drug reference, INN, dosage and duration. Direct print or PDF, with or without the practice header.
+29cf149d	Certificates &amp; reports
+b90c727a	Medical certificates, requests, fitness reports and templates. Documents are generated from the record, with no retyping.
+65fde33b	Payments &amp; statistics
+ab7cb04c	Fees, payments, unpaid invoices and activity reports. Monthly figures update as consultations are recorded.
+228cb5f8	Internal messaging
+f2123bbb	A simple channel between doctor and reception for calls, emergencies and the day's instructions.
+f706780e	Backups
+d0b5293e	Your data stays with you. One-click backup and restore, history kept on the server workstation.
+4608b9e0	Languages &amp; appearance
+42188349	French, Arabic and English. 18 preset palettes and 10 custom colours to adapt the interface to your practice.
+dee96c30	A consultation that follows <span class="grad-text">your reasoning</span>
+74e6841e	The record opens with the patient already selected. You enter the reason, examination and diagnosis; history, vitals and scores stay within reach.
+907f9f08	History, allergies and treatments recalled in the form
+c1b6fcab	Vitals and clinical scores saved with the consultation
+06674a5e	Diagnostic support and red flags for ambiguous cases
+d1c8a60e	Report and certificates generated from the same record
+e5a7223f	Review the screens <span aria-hidden="true">→</span>
+7b9c8ce1	The prescription ready, <span class="grad-text">before the patient leaves</span>
+50d4968d	The drug reference suggests form, dosage and duration. The prescription fills up during the consultation, then prints or exports to PDF.
+5ce2b618	Search by name, INN or dosage form
+4232acbe	Suggested dosages and durations, editable in one gesture
+90f0060c	Import current treatments in one click
+bf411e5a	Printing with the practice header or server-side PDF
+e6ec16eb	Request a demo <span aria-hidden="true">→</span>
+43c5c749	The complete record, <span class="grad-text">readable at a glance</span>
+123ff086	The summary sheet gathers the essentials: history, current medication, latest vitals and last consultation. No more hunting through tabs for information.
+9f723e99	Clear summary of history and allergies
+6d904df2	Dated prescriptions and current medication
+2a930e9e	Vitals chart and consultation history
+44ad250e	Patient QR code for quick access to the record
+1465285d	View the record full size <span aria-hidden="true">→</span>
+4ba98f6a	Version 2.0
+b771528d	What changes <span class="grad-text">day to day</span>
+c14f78f5	A redesigned experience, not just new colours: the interface was rethought to fit every screen and cut unnecessary gestures.
+8ccd08cd	Calmer interface
+b86a138b	Less visual noise, more space, a clear hierarchy between record, appointment and consultation.
+a531746f	Adaptive window
+705bf3c8	The application adjusts to screen resolution and Windows scaling, and never runs past the bottom of the screen.
+0b76b23d	Collapsible sidebar
+c652eb3e	The menu folds into an icon rail and expands on hover. More room for tables and forms.
+6350ca0f	18 palettes + 10 colours
+b7717ea0	Atlas Blue becomes the reference palette. Each practice can build its own and find it again on next launch.
+14d6b815	Secretary edition
+7a214834	A dedicated binary for the front desk: patients, appointments, payments and messaging, with the right permissions from the start.
+615ed9d1	Pre-filled prescription
+48da0ae3	Current treatments and dosage are imported automatically, for a prescription ready in two clicks.
+4502db4f	Editions
+5a1fe4b5	Two binaries, <span class="grad-text">one practice</span>
+b7d38b0d	Doctor and reception share the same data, each with the interface and permissions that suit them.
+2a76b34b	Doctor edition
+2d6f4702	The complete consultation workstation.
+a87e97c3	Patient record, consultations and prescriptions
+4f66067d	Certificates, scores and diagnostic support
+188d8037	Statistics, backups and settings
+b8369370	Teleconsultation and practice messaging
+49b06ab5	Secretary edition
+b51a3567	Reception and scheduling, without the extra weight.
+f26c5b9a	Patient check-in and record creation
+4a963730	Appointments, statuses and waiting room
+63d8646b	Payments, unpaid invoices and receipts
+6150970d	Internal messaging with the doctor
+46756750	Discover the edition
+f7c1c756	Secretary workstation
+1f17b7cb	A second workstation, <span class="grad-text">linked to the practice</span>
+00a6ebc0	AtlasMedica Secretary is a full application, installed on the reception computer. It connects to the doctor's workstation over the local network, shares the same patients and stores no data on its own disk.
+049e1380	The doctor starts pairing
+0366285e	In Settings → Connection, they start listening. A 6-digit code appears: valid for 5 minutes, single use and renewed automatically.
+94ad6df2	The secretary joins the practice
+f3f18132	On their workstation, they choose "Join a practice". The application detects the doctor's workstation on the local network; if not, the IP address can be entered manually.
+0ea92097	A named account, never MySQL
+abf2b297	The validated code creates an API "assistant" account. No database credentials are shared, and the workstation can be revoked at any time from the doctor's post.
+a9d9c3e1	Connection only on the practice's local network: no cloud, no port opened to the internet. The secretary workstation has no local database.
+69a6d0b4	Day to day
+76d5ce40	Reception, <span class="grad-text">without the overload</span>
+1bb01846	The secretary account opens the reception interface, with only the modules reception needs. Medical screens stay reserved for the doctor, in both the interface and the API.
+02d484a3	Dashboard: today's appointments, patients in the room, completed and no-shows
+d937ceff	Patient check-in: scan the QR code or enter the record code, then send to the room
+f5d5ce53	Patients: search, create and update records
+8abf4e4f	Appointments: schedule, book and change status in one click
+e57210ad	Payments: fees, status, method, amount received, unpaid items and additional examinations
+29ad3a65	Internal messaging with the doctor, depending on the active plan
+4069206d	Secretary account permissions
+10d5b71f	Limited access, checked on the server.
+65134e95	Consultations, prescriptions and certificates: hidden
+21c8e727	Financial statistics, drugs and backups: hidden
+519f29be	Users and sensitive settings: reserved for the doctor
+837eef74	Data and backups kept on the doctor's workstation
+7aaeaf0d	Immediate revocation of the workstation from Settings → Connection
+83aac7ae	The secretary workstation holds neither a database nor MySQL credentials. If it is lost or replaced, the doctor revokes its access in one click.
+321b5e76	Behind the scenes
+08c1f580	Two consoles, <span class="grad-text">the practice under control</span>
+1965ac76	Behind the consultation workstations, two discreet tools keep an eye on the practice's accounts and licences.
+6488c20d	Server console
+81c17056	The workstation that hosts the practice database.
+a1e653bf	Practice accounts, roles and statuses
+725b20b6	MySQL connections and live sessions
+1cec93d9	Secretary workstations paired on the network
+478ae09b	Local database explorer, query by query
+b285d9ab	Learn more
+130bce91	Licence admin
+4bddad2c	Issuing licences, signed and traceable.
+da0fbac9	Ed25519-signed licences, verified by the application
+991d1705	Editions, durations and expiry dates
+37202c84	Sales history and customer record
+34a04b7f	Private key kept off the consultation workstation
+95380379	Pricing
+d72d2600	Three plans, <span class="grad-text">one simple choice</span>
+d9efc8f7	One question: how many people work in the practice? Monthly plans have no commitment; the lifetime licence is for those who prefer to pay once.
+64dbd28d	<span class="offer-step">1</span><b>You work alone</b><span>BASE</span>
+6def2728	<span class="offer-step">2</span><b>You have a reception desk</b><span>EXTRA</span>
+0870239c	<span class="offer-step">3</span><b>Several practitioners</b><span>FULL OPTION</span>
+5911435c	The individual practice
+e592abb9	On quotation
+47f60c00	Patients &amp; consultations
+e0ee01f9	Appointments &amp; calendar
+8fa49138	Simple prescriptions
+bcd1605a	Fees &amp; payments
+23d50515	Backup / restore
+5818ef0e	Choose BASE
+ef7bdfc5	Recommended
+8799b8f9	The practice with a reception desk
+afe99b44	DZD / month
+a09e2f95	Everything in BASE
+f72300d8	Secretary workstation supported
+19121a83	Certificates &amp; clinical scores
+043083d5	Drug reference and INN prescriptions
+5fc0206b	Patient QR, waiting list, statistics
+6dbbbdc5	Theme, 3 languages, teleconsultation
+25c168a1	Choose EXTRA
+96723fbd	The clinic, multiple workstations
+f4623ec8	Everything in EXTRA
+d459b596	Multi-user &amp; roles
+1bce67e9	Granular permissions
+7e7102fc	Clinic QR prescription
+f58149a1	Advanced financial statistics
+36c36906	24/7 support + 2-day training
+4cb5d661	Choose FULL OPTION
+e2f66eba	One-time payment
+5f31dc47	Lifetime licence — 100,000 DZD
+59d940ec	Everything in FULL OPTION, no subscription: lifetime updates, data migration and priority support.
+fea7e949	Choose the lifetime licence
+a1c22090	Website, domain, on-site training or a custom project: <a href="#contact">request a quote</a>.
+d19c9bf3	Try ATLASMEDICA 2.0 for 7 days
+6c024d22	All FULL OPTION features, no commitment and no credit card.
+1cc10c8f	Start the trial
+67675c67	Frequently <span class="grad-text">asked questions</span>
+efacfaab	Where is my data stored?
+28a58858	On your own server workstation. You keep full control and can back up or restore in one click, without relying on an external service.
+704d9adc	Is there a trial period?
+2a09dd2f	Yes, 7 free days with all FULL OPTION features, no credit card. Your data is kept if you subscribe.
+142a807d	What is the difference between the Doctor and Secretary editions?
+b474facf	Both share the same data. The Doctor edition opens consultations, prescriptions and statistics; the Secretary edition focuses on reception, appointments and payments.
+2c2c0db0	Does the application fit my screen?
+a2a90c60	Yes. The window sizes itself to the usable screen area and accounts for Windows scaling. Version 2.0 fixes overflow on 1366×768 and 1024×768 screens.
+66f3b8f0	Does AI replace my judgement?
+b3cdfba6	No. It supports clinical reasoning: it suggests an argued differential diagnosis, flags red flags and reminds you that it does not replace the practitioner.
+e85a9ec5	Do my patients need to install software for teleconsultation?
+a455a81a	No. They simply open the room link in their browser.
+4dc03f11	The practice's medical software, from appointment to prescription. Designed in Algeria, for doctors and secretarial staff.
+d752b4d9	Product
+07271b57	What's new in 2.0
+4c9055dd	Company
+24a51570	Consoles
+d38b7292	© 2026 ATLASMEDICA — All rights reserved.
+e8fb821a	AtlasMedica dashboard: appointments, consultations and practice indicators
+e1c42a55	Start-up — the application gets ready in a few seconds.
+6cb6f2e4	AtlasMedica 2.0 start-up screen
+3705e3a3	Sign-in — a secure space for every member of the practice.
+83247bf4	AtlasMedica sign-in screen
+97a662a5	Dashboard — the practice's day at a glance.
+606db3c1	AtlasMedica dashboard
+4ebdb602	Patients — the practice list, the patient QR and shortcuts.
+ccb022f7	Patient list with the information bar and QR code
+8d8912bd	Patient record — history, medication, vitals and last consultation.
+5024db41	Patient summary sheet: history, medication, vitals
+afbc3f98	Appointments — schedule, statuses and waiting room in real time.
+30cd9c92	AtlasMedica appointment schedule
+ee6c7659	Consultation — reason, examination, diagnosis and follow-up in one form.
+9965fb39	AtlasMedica consultation form
+ef1a6684	Prescription — the drug reference, dosage and printing.
+1faff20e	Prescriptions tab with the patient's prescription
+9a1d3226	AtlasMedica dashboard in light theme, Atlas Blue palette
+304c4a24	Consultation: clinical examination, history and prescriptions
+c3f05b3f	Prescription: drugs, dosage and printing
+481b9227	Patient record: history, medication, vitals and last consultation
+640eacbb	AtlasMedica server console: practice accounts, MySQL sessions and SQL explorer
+d361cf06	AtlasMedica licence admin console: issuing an Ed25519-signed licence
+163ca3f4	Screenshot preview
+0be150df	Close
+c4bf5609	ATLASMEDICA 2.0 — The practice's medical software, from appointment to prescription
+d9980ec6	ATLASMEDICA 2.0: patient records, appointments, consultations, prescriptions, certificates and statistics in a clear interface. Designed for doctors and secretarial staff. Free 7-day trial.
+e9d04f7d	ATLASMEDICA 2.0 — The practice's medical software
+89e0e538	From start-up to prescription: a calmer interface for the doctor and the reception desk. Version 2.0 available.

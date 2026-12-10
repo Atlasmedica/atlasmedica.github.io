@@ -7,12 +7,24 @@ Site statique de présentation d'ATLASMEDICA 2.0 (GitHub Pages) :
 
 | Fichier | Rôle |
 | --- | --- |
-| `index.html` | Page d'accueil : hero, galerie « Du démarrage à l'ordonnance », modules, nouveautés 2.0, éditions, tarifs, FAQ, contact |
-| `style.css` | Thème sombre bleu/cyan aligné sur l'application (tokens, composants, responsive) |
-| `script.js` | Navigation, apparitions au défilement, compteurs, visionneuse d'images, WhatsApp, formulaire FormSubmit |
-| `promo.html` | Présentation animée (capture OBS) |
-| `poster.html` | Affiche verticale |
+| `index.html` | Accueil : les trois volets, le socle commun, le contact |
+| `atlasmedica.html` | Volet AtlasMedica 2.0 : parcours, modules, éditions, **documentation Secrétaire**, consoles, tarifs, FAQ |
+| `atlasclinic.html` | Volet AtlasClinic (clinique multidisciplinaire) |
+| `dialysmed.html` | Volet Dialysemed (suivi de dialyse) |
+| `style.css` | Thème sombre bleu/cyan aligné sur l'application (tokens, composants, responsive, sélecteur de langue, RTL) |
+| `script.js` | Navigation, apparitions au défilement, compteurs, visionneuse d'images, WhatsApp, formulaire FormSubmit ; libellés dynamiques via `siteT()` |
+| `i18n-site.js` | Runtime de traduction côté client (hash des textes, restauration du français, `dir="rtl"`, mémorisation de la langue) |
+| `i18n-site-data.js` | Dictionnaires EN et AR générés depuis `i18n/` — ne pas modifier à la main |
+| `i18n/` | `units.json` (textes français extraits) et traductions `en/*.tsv`, `ar/*.tsv` |
+| `tools/` | `extract-i18n.mjs` (extraction jsdom) et `build-i18n.mjs` (assemblage + contrôle) |
+| `tests/` | Tests du site (`node --test tests/*.test.mjs`) |
+| `promo.html` | Présentation animée (capture OBS), en français |
+| `poster.html` | Affiche verticale, en français |
 | `assets/screenshots/` | Captures réelles de l'application 2.0, de `splash.jpg` à `ordonnance.jpg` |
+
+Le site ne décrit que des fonctions réellement présentes dans l'application.
+Il n'annonce **ni rendez-vous en ligne ni prise de rendez-vous sur le web** :
+le contact se fait par formulaire, e-mail ou WhatsApp.
 
 ## Captures d'écran
 
@@ -35,6 +47,59 @@ le parcours d'une consultation :
 
 Pour les remplacer : capturer la fenêtre de l'application, redimensionner en
 1600×1000 (JPEG qualité ~92) et conserver les mêmes noms de fichiers.
+
+## Documentation Secrétaire
+
+La page `atlasmedica.html` documente le poste Secrétaire, installé sur
+l'ordinateur de l'accueil :
+
+- **`#secretaire`** — l'appairage : le médecin démarre l'écoute
+  (Paramètres → Connexion), un code à 6 chiffres valable 5 minutes s'affiche,
+  la secrétaire rejoint le cabinet par le réseau local (détection automatique
+  ou adresse IP), le code crée un compte API `assistant`. Aucun identifiant
+  MySQL n'est partagé et le poste ne stocke aucune donnée locale.
+- **`#secretaire-capabilities`** — le quotidien et les droits : accueil,
+  rendez-vous, patients, paiements, messagerie ; consultations, ordonnances,
+  certificats, statistiques financières et paramètres sensibles restent
+  réservés au médecin. Révocation immédiate depuis le poste médecin.
+
+La source technique de référence est
+`atlasmedica-rs/docs/PLAN_SECRETAIRE.md` (dépôt de l'application).
+
+## Site trilingue (français, anglais, arabe)
+
+Les quatre pages principales proposent un sélecteur **FR / EN / ع** dans
+l'en-tête. Le choix est mémorisé (`localStorage`, clé `atlas_site_lang`) et
+peut être forcé par l'URL (`?lang=en`, `?lang=ar`). L'arabe bascule la page en
+`dir="rtl"` ; les noms propres (AtlasMedica, AtlasClinic, Dialysemed, BASE,
+EXTRA, FULL OPTION…) restent inchangés.
+
+Fonctionnement :
+
+1. `tools/extract-i18n.mjs` lit les pages avec jsdom et produit
+   `i18n/units.json` : chaque texte reçoit un hash FNV-1a stable calculé sur
+   le type, le texte normalisé et sa structure inline (balises/classes).
+2. Les traductions vivent dans `i18n/en/*.tsv` et `i18n/ar/*.tsv`
+   (`hash<TAB>texte`). Une traduction identique au français est autorisée.
+3. `tools/build-i18n.mjs` vérifie que chaque texte est traduit, que la
+   structure HTML (liens, `span.grad-text`, flèches…) est préservée, puis
+   génère `i18n-site-data.js`.
+4. Au chargement, `i18n-site.js` recalcule les mêmes hash et remplace le
+   contenu. Si une clé manque, le texte français reste affiché : aucune page
+   cassée.
+
+Maintenance :
+
+```powershell
+npm install                 # jsdom, pour l'extraction uniquement
+npm run i18n:extract        # après une modification du contenu français
+npm run build:i18n          # régénère i18n-site-data.js
+npm test                    # 45 tests, dont la couverture i18n
+```
+
+Après `i18n:extract`, `build:i18n` liste les nouveaux hash à traduire dans
+`i18n/en/` et `i18n/ar/`. `promo.html` et `poster.html` restent en français :
+ce sont des supports visuels, pas des pages de navigation.
 
 ## Formulaire de contact
 

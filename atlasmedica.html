@@ -37,6 +37,11 @@
       <a href="dialysmed.html">Dialysemed</a>
     </nav>
     <div class="nav-cta">
+      <div class="lang-switch no-i18n" role="group" aria-label="Langue du site">
+        <button type="button" class="lang-btn is-active" data-lang="fr" lang="fr" aria-pressed="true">FR</button>
+        <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-btn" data-lang="ar" lang="ar" aria-pressed="false">ع</button>
+      </div>
       <a href="#contact" class="btn btn-primary">Demander une démo</a>
       <button class="nav-burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
     </div>
@@ -344,6 +349,71 @@
     </div>
   </section>
 
+  <!-- ===== POSTE SECRETAIRE ===== -->
+  <section class="section section-alt" id="secretaire">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">Poste secrétaire</span>
+        <h2>Un second poste, <span class="grad-text">relié au cabinet</span></h2>
+        <p>AtlasMedica Secrétaire est une application à part entière, installée sur l'ordinateur de l'accueil. Elle se connecte au poste du médecin par le réseau local, partage les mêmes patients et ne stocke aucune donnée sur son propre disque.</p>
+      </div>
+      <div class="news-grid">
+        <article class="news reveal">
+          <span class="news-num">01</span>
+          <h3>Le médecin ouvre l'appairage</h3>
+          <p>Dans Paramètres → Connexion, il démarre l'écoute. Un code à 6 chiffres s'affiche : valable 5 minutes, utilisable une seule fois et renouvelé automatiquement.</p>
+        </article>
+        <article class="news reveal">
+          <span class="news-num">02</span>
+          <h3>La secrétaire rejoint le cabinet</h3>
+          <p>Sur son poste, elle choisit « Rejoindre un cabinet ». L'application détecte le poste médecin sur le réseau local ; à défaut, l'adresse IP se saisit à la main.</p>
+        </article>
+        <article class="news reveal">
+          <span class="news-num">03</span>
+          <h3>Un compte nominatif, jamais MySQL</h3>
+          <p>Le code validé crée un compte API « assistant ». Aucun identifiant de base n'est communiqué, et le poste se révoque à tout moment depuis le poste médecin.</p>
+        </article>
+      </div>
+      <p class="secretary-note reveal">Connexion uniquement sur le réseau local du cabinet : ni cloud, ni ouverture de port sur Internet. Le poste secrétaire n'a pas de base de données locale.</p>
+    </div>
+  </section>
+
+  <!-- ===== CAPACITES SECRETAIRE ===== -->
+  <section class="section" id="secretaire-capabilities">
+    <div class="container split">
+      <div class="split-body reveal">
+        <span class="kicker">Au quotidien</span>
+        <h2>L'accueil, <span class="grad-text">sans surcharge</span></h2>
+        <p>Le compte secrétaire ouvre l'interface d'accueil, avec les seuls modules utiles au secrétariat. Les écrans médicaux restent réservés au médecin, côté interface comme côté API.</p>
+        <ul class="check-list">
+          <li>Tableau de bord : rendez-vous du jour, patients en salle, terminés et absents</li>
+          <li>Accueil patient : scan du QR code ou saisie du code dossier, puis passage en salle</li>
+          <li>Patients : recherche, création et mise à jour du dossier</li>
+          <li>Rendez-vous : planning, prise de rendez-vous et changement de statut en un clic</li>
+          <li>Paiements : honoraires, statut, moyen, montant reçu, impayés et examens complémentaires</li>
+          <li>Messagerie interne avec le médecin, selon l'offre active</li>
+        </ul>
+        <a href="#contact" class="link-arrow">Demander une démonstration <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="reveal">
+        <article class="edition">
+          <div class="edition-head">
+            <span class="edition-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.4 8-8 9-4.6-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <div><h3>Droits du compte secrétaire</h3><p>Un accès limité, vérifié côté serveur.</p></div>
+          </div>
+          <ul class="check-list">
+            <li>Consultations, ordonnances et certificats : masqués</li>
+            <li>Statistiques financières, médicaments et sauvegardes : masqués</li>
+            <li>Utilisateurs et paramètres sensibles : réservés au médecin</li>
+            <li>Données et sauvegardes conservées sur le poste du médecin</li>
+            <li>Révocation immédiate du poste depuis Paramètres → Connexion</li>
+          </ul>
+          <p class="secretary-card-note">Le poste secrétaire ne contient ni base de données ni identifiant MySQL. S'il est perdu ou remplacé, le poste médecin révoque son accès en un clic.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== CONSOLES ===== -->
   <section class="section" id="consoles">
     <div class="container">
@@ -390,13 +460,18 @@
     <div class="container">
       <div class="sec-head reveal">
         <span class="kicker">Tarifs</span>
-        <h2>Une offre pour <span class="grad-text">chaque structure</span></h2>
-        <p>Sans engagement. L'essai de 7 jours ouvre toutes les fonctionnalités.</p>
+        <h2>Trois offres, <span class="grad-text">un choix simple</span></h2>
+        <p>Une seule question : combien de personnes travaillent au cabinet ? Le mensuel est sans engagement ; la licence à vie existe pour ceux qui préfèrent payer une fois.</p>
       </div>
-      <div class="price-grid">
+      <ol class="offer-scale reveal">
+        <li><span class="offer-step">1</span><b>Vous êtes seul</b><span>BASE</span></li>
+        <li><span class="offer-step">2</span><b>Vous avez un secrétariat</b><span>EXTRA</span></li>
+        <li><span class="offer-step">3</span><b>Plusieurs praticiens</b><span>FULL OPTION</span></li>
+      </ol>
+      <div class="price-grid price-grid--three">
         <article class="price reveal">
           <h3>BASE</h3>
-          <p class="price-desc">L'essentiel pour démarrer</p>
+          <p class="price-desc">Le cabinet individuel</p>
           <div class="price-num"><small>Sur devis</small></div>
           <ul>
             <li>Patients & consultations</li>
@@ -410,21 +485,21 @@
         <article class="price featured reveal">
           <span class="price-badge">Recommandé</span>
           <h3>EXTRA</h3>
-          <p class="price-desc">Pour le cabinet avec équipe</p>
+          <p class="price-desc">Le cabinet avec secrétariat</p>
           <div class="price-num">10 000 <small>DA / mois</small></div>
           <ul>
             <li>Tout BASE</li>
-            <li>Thème & multilangue</li>
+            <li>Poste secrétaire compatible</li>
             <li>Certificats & scores cliniques</li>
             <li>Référentiel et prescriptions DCI</li>
             <li>QR patient, file d'attente, stats</li>
-            <li>Aide au diagnostic & téléconsultation</li>
+            <li>Thème, 3 langues, téléconsultation</li>
           </ul>
           <a href="#contact" class="btn btn-primary">Choisir EXTRA</a>
         </article>
         <article class="price reveal">
           <h3>FULL OPTION</h3>
-          <p class="price-desc">Pour la clinique</p>
+          <p class="price-desc">La clinique, plusieurs postes</p>
           <div class="price-num">20 000 <small>DA / mois</small></div>
           <ul>
             <li>Tout EXTRA</li>
@@ -436,32 +511,16 @@
           </ul>
           <a href="#contact" class="btn btn-outline">Choisir FULL OPTION</a>
         </article>
-        <article class="price reveal">
-          <h3>LICENCE À VIE</h3>
-          <p class="price-desc">Achat unique, sans abonnement</p>
-          <div class="price-num">100 000 <small>DA unique</small></div>
-          <ul>
-            <li>Tout FULL OPTION</li>
-            <li>Mises à jour à vie</li>
-            <li>Migration des données incluse</li>
-            <li>SAV & assistance prioritaire</li>
-          </ul>
-          <a href="#contact" class="btn btn-outline">Choisir la licence</a>
-        </article>
-        <article class="price dark-card reveal">
-          <h3>FULL CONTROL</h3>
-          <p class="price-desc">Clé en main sur mesure</p>
-          <div class="price-num">120 000 <small>DA unique</small></div>
-          <ul>
-            <li>Tout FULL OPTION</li>
-            <li>Licence définitive + mises à jour</li>
-            <li>Site web personnalisé + domaine</li>
-            <li>RDV en ligne pour vos patients</li>
-            <li>Formation approfondie (5 jours)</li>
-          </ul>
-          <a href="#contact" class="btn btn-gradient">Choisir FULL CONTROL</a>
-        </article>
       </div>
+      <div class="lifetime-band reveal">
+        <div>
+          <span class="kicker">Paiement unique</span>
+          <h3>Licence à vie — 100 000 DA</h3>
+          <p>Tout FULL OPTION, sans abonnement : mises à jour à vie, migration des données et assistance prioritaire.</p>
+        </div>
+        <a href="#contact" class="btn btn-outline">Choisir la licence à vie</a>
+      </div>
+      <p class="offer-custom reveal">Site web, domaine, formation sur site ou projet sur mesure : <a href="#contact">demandez un devis</a>.</p>
       <div class="trial-cta reveal">
         <div>
           <h3>Testez ATLASMEDICA 2.0 pendant 7 jours</h3>
@@ -608,6 +667,8 @@
   <p class="lightbox-caption" id="lightboxCaption"></p>
 </dialog>
 
+<script src="i18n-site-data.js"></script>
+<script src="i18n-site.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

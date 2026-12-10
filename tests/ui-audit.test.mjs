@@ -93,5 +93,5 @@ test("le style d’accessibilité est présent", () => {
 });
 
 test("le burger annonce son état au clavier", () => {
-  assert.match(js, /setAttribute\('aria-label', open \? 'Fermer le menu' : 'Ouvrir le menu'\)/);
+  assert.match(js, /setAttribute\('aria-label', open \? label\('Fermer le menu'\) : label\('Ouvrir le menu'\)\)/);
 });

@@ -11,11 +11,12 @@ function initNav(){
   addEventListener('scroll', onScroll, {passive:true});
   onScroll();
 
+  const label = (fr) => window.siteT ? siteT(fr) : fr;
   const close = () => {
     burger.classList.remove('open');
     links.classList.remove('open');
     burger.setAttribute('aria-expanded', 'false');
-    burger.setAttribute('aria-label', 'Ouvrir le menu');
+    burger.setAttribute('aria-label', label('Ouvrir le menu'));
   };
 
   burger.addEventListener('click', () => {
@@ -23,7 +24,7 @@ function initNav(){
     burger.classList.toggle('open', open);
     links.classList.toggle('open', open);
     burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    burger.setAttribute('aria-label', open ? label('Fermer le menu') : label('Ouvrir le menu'));
   });
 
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
@@ -76,7 +77,9 @@ function initCounters(){
 
 /* WhatsApp links */
 function initWhatsapp(){
-  const msg = 'Bonjour ATLASMEDICA, je souhaite des informations sur vos offres.';
+  const msg = window.siteT
+    ? siteT('Bonjour ATLASMEDICA, je souhaite des informations sur vos offres.')
+    : 'Bonjour ATLASMEDICA, je souhaite des informations sur vos offres.';
   const href = 'https://wa.me/213770871850?text=' + encodeURIComponent(msg);
   ['waBtn', 'waInline', 'formWa'].forEach((id) => {
     const el = document.getElementById(id);
@@ -133,7 +136,7 @@ function initForm(){
 
     const btn = form.querySelector('button[type=submit]');
     const original = btn.textContent;
-    btn.textContent = 'Envoi en cours…';
+    btn.textContent = window.siteT ? siteT('Envoi en cours…') : 'Envoi en cours…';
     btn.disabled = true;
     if(ok) ok.classList.remove('show');
     if(err) err.classList.remove('show');
@@ -159,11 +162,11 @@ function initForm(){
       if(!resp.ok || String(result.success) === 'false'){
         throw new Error(result.message || 'Erreur serveur');
       }
-      btn.textContent = '✓ Message envoyé !';
+      btn.textContent = window.siteT ? siteT('✓ Message envoyé !') : '✓ Message envoyé !';
       if(ok) ok.classList.add('show');
       form.reset();
     } catch(error) {
-      btn.textContent = '✗ Échec. Réessayez.';
+      btn.textContent = window.siteT ? siteT('✗ Échec. Réessayez.') : '✗ Échec. Réessayez.';
       if(err) err.classList.add('show');
     }
 
@@ -178,4 +181,6 @@ function initForm(){
 
 document.addEventListener('DOMContentLoaded', () => {
   initNav(); initReveal(); initCounters(); initWhatsapp(); initLightbox(); initForm();
+  // Le message WhatsApp et les libellés dynamiques suivent la langue choisie.
+  window.addEventListener('atlas:lang', initWhatsapp);
 });

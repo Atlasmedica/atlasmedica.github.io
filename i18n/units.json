@@ -1,0 +1,2599 @@
+[
+ {
+  "h": "fa646208",
+  "kind": "text",
+  "tag": "a",
+  "text": "Aller au contenu principal",
+  "html": "Aller au contenu principal"
+ },
+ {
+  "h": "cc14b4b4",
+  "kind": "text",
+  "tag": "a",
+  "text": "Accueil",
+  "html": "Accueil"
+ },
+ {
+  "h": "a83da454",
+  "kind": "text",
+  "tag": "a",
+  "text": "AtlasMedica",
+  "html": "AtlasMedica"
+ },
+ {
+  "h": "1ba6a173",
+  "kind": "text",
+  "tag": "a",
+  "text": "AtlasClinic",
+  "html": "AtlasClinic"
+ },
+ {
+  "h": "e17eeaf1",
+  "kind": "text",
+  "tag": "a",
+  "text": "Dialysemed",
+  "html": "Dialysemed"
+ },
+ {
+  "h": "a4d38fb1",
+  "kind": "text",
+  "tag": "a",
+  "text": "Demander une démo",
+  "html": "Demander une démo"
+ },
+ {
+  "h": "fb2bc22d",
+  "kind": "text",
+  "tag": "span",
+  "text": "La suite ATLAS",
+  "html": "<span class=\"badge-dot\"></span> La suite ATLAS"
+ },
+ {
+  "h": "0272ea03",
+  "kind": "text",
+  "tag": "h1",
+  "text": "Trois métiers, trois logiciels, un seul clic.",
+  "html": "Trois métiers, <span class=\"grad-text\">trois logiciels</span>, un seul clic."
+ },
+ {
+  "h": "759dd99d",
+  "kind": "text",
+  "tag": "p",
+  "text": "Choisissez le volet qui correspond à votre pratique. Chaque carte ouvre directement sa page, ses fonctions et ses écrans réels.",
+  "html": "Choisissez le volet qui correspond à votre pratique. Chaque carte ouvre directement sa page, ses fonctions et ses écrans réels."
+ },
+ {
+  "h": "a81bd612",
+  "kind": "text",
+  "tag": "span",
+  "text": "Cabinet médical AtlasMedica Dossier patient, rendez-vous, consultation, ordonnance et secrétariat. Ouvrir AtlasMedica →",
+  "html": "<span class=\"hub-tag\">Cabinet médical</span> <strong class=\"hub-title\">AtlasMedica</strong> <span class=\"hub-desc\">Dossier patient, rendez-vous, consultation, ordonnance et secrétariat.</span> <span class=\"hub-open\">Ouvrir AtlasMedica <span aria-hidden=\"true\">→</span></span>"
+ },
+ {
+  "h": "a6e13b42",
+  "kind": "text",
+  "tag": "span",
+  "text": "Clinique multidisciplinaire AtlasClinic Dossier unique, consultations par spécialité, planning, pharmacie, laboratoire et facturation. Explorer AtlasClinic →",
+  "html": "<span class=\"hub-tag\">Clinique multidisciplinaire</span> <strong class=\"hub-title\">AtlasClinic</strong> <span class=\"hub-desc\">Dossier unique, consultations par spécialité, planning, pharmacie, laboratoire et facturation.</span> <span class=\"hub-open\">Explorer AtlasClinic <span aria-hidden=\"true\">→</span></span>"
+ },
+ {
+  "h": "ae522a99",
+  "kind": "text",
+  "tag": "span",
+  "text": "Centre de dialyse Dialysemed Suivi des échéances, recherche et filtres, données exportables et facturation en un clic. Explorer Dialysemed →",
+  "html": "<span class=\"hub-tag\">Centre de dialyse</span> <strong class=\"hub-title\">Dialysemed</strong> <span class=\"hub-desc\">Suivi des échéances, recherche et filtres, données exportables et facturation en un clic.</span> <span class=\"hub-open\">Explorer Dialysemed <span aria-hidden=\"true\">→</span></span>"
+ },
+ {
+  "h": "f798f647",
+  "kind": "text",
+  "tag": "span",
+  "text": "La suite",
+  "html": "La suite"
+ },
+ {
+  "h": "520b6809",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Un socle commun, trois usages",
+  "html": "Un socle commun, <span class=\"grad-text\">trois usages</span>"
+ },
+ {
+  "h": "33d6aefa",
+  "kind": "text",
+  "tag": "p",
+  "text": "Trois applications distinctes, pensées pour des métiers différents, avec la même exigence : une interface claire et des données maîtrisées.",
+  "html": "Trois applications distinctes, pensées pour des métiers différents, avec la même exigence : une interface claire et des données maîtrisées."
+ },
+ {
+  "h": "ef431fb2",
+  "kind": "text",
+  "tag": "div",
+  "text": "AtlasMedicaLe quotidien du cabinet : du rendez-vous à l'ordonnance, avec un poste secrétariat dédié.",
+  "html": "<b>AtlasMedica</b>Le quotidien du cabinet : du rendez-vous à l'ordonnance, avec un poste secrétariat dédié."
+ },
+ {
+  "h": "f1fff338",
+  "kind": "text",
+  "tag": "div",
+  "text": "AtlasClinicLa clinique multidisciplinaire : plusieurs spécialités, un dossier patient unique et une administration centrale.",
+  "html": "<b>AtlasClinic</b>La clinique multidisciplinaire : plusieurs spécialités, un dossier patient unique et une administration centrale."
+ },
+ {
+  "h": "1b5c3af1",
+  "kind": "text",
+  "tag": "div",
+  "text": "DialysemedLe centre de dialyse : échéances de sérologie et d'échodoppler, suivi et stratifications.",
+  "html": "<b>Dialysemed</b>Le centre de dialyse : échéances de sérologie et d'échodoppler, suivi et stratifications."
+ },
+ {
+  "h": "18caab96",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Contact",
+  "html": "Contact"
+ },
+ {
+  "h": "5bfc1a50",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Parlons de votre offre",
+  "html": "Parlons de <span class=\"grad-text\">votre offre</span>"
+ },
+ {
+  "h": "33f92c98",
+  "kind": "text",
+  "tag": "p",
+  "text": "Dites-nous votre structure : nous vous proposons l'offre adaptée et une démonstration personnalisée de la version 2.0.",
+  "html": "Dites-nous votre structure : nous vous proposons l'offre adaptée et une démonstration personnalisée de la version 2.0."
+ },
+ {
+  "h": "b0c985ae",
+  "kind": "text",
+  "tag": "li",
+  "text": "✉ atlasmedica.group@gmail.com",
+  "html": "<span class=\"c-ico\" aria-hidden=\"true\">✉</span> atlasmedica.group@gmail.com"
+ },
+ {
+  "h": "c7815169",
+  "kind": "text",
+  "tag": "li",
+  "text": "◷ Réponse sous 24 h ouvrées",
+  "html": "<span class=\"c-ico\" aria-hidden=\"true\">◷</span> Réponse sous 24 h ouvrées"
+ },
+ {
+  "h": "d6c6e5b3",
+  "kind": "text",
+  "tag": "li",
+  "text": "✓ Accompagnement à l'installation",
+  "html": "<span class=\"c-ico\" aria-hidden=\"true\">✓</span> Accompagnement à l'installation"
+ },
+ {
+  "h": "b34a26e5",
+  "kind": "text",
+  "tag": "span",
+  "text": "Discuter sur WhatsApp",
+  "html": "Discuter sur WhatsApp"
+ },
+ {
+  "h": "bfdaf384",
+  "kind": "text",
+  "tag": "label",
+  "text": "Nom complet",
+  "html": "Nom complet"
+ },
+ {
+  "h": "1baaadf2",
+  "kind": "text",
+  "tag": "label",
+  "text": "Email",
+  "html": "Email"
+ },
+ {
+  "h": "7327ce16",
+  "kind": "text",
+  "tag": "label",
+  "text": "Téléphone",
+  "html": "Téléphone"
+ },
+ {
+  "h": "0ebef82a",
+  "kind": "text",
+  "tag": "label",
+  "text": "Offre",
+  "html": "Offre"
+ },
+ {
+  "h": "27a46ed3",
+  "kind": "text",
+  "tag": "option",
+  "text": "Essai 7 jours",
+  "html": "Essai 7 jours"
+ },
+ {
+  "h": "fa466e7f",
+  "kind": "text",
+  "tag": "option",
+  "text": "Autre / sur mesure",
+  "html": "Autre / sur mesure"
+ },
+ {
+  "h": "ab4691b3",
+  "kind": "text",
+  "tag": "label",
+  "text": "Message",
+  "html": "Message"
+ },
+ {
+  "h": "a617ad15",
+  "kind": "text",
+  "tag": "button",
+  "text": "Envoyer la demande",
+  "html": "Envoyer la demande"
+ },
+ {
+  "h": "c9953e0a",
+  "kind": "text",
+  "tag": "p",
+  "text": "✓ Merci ! Nous revenons vers vous sous 24 h.",
+  "html": "✓ Merci ! Nous revenons vers vous sous 24 h."
+ },
+ {
+  "h": "37973d23",
+  "kind": "text",
+  "tag": "p",
+  "text": "✗ L'envoi a échoué. Réessayez ou écrivez-nous sur WhatsApp.",
+  "html": "✗ L'envoi a échoué. Réessayez ou écrivez-nous sur <a id=\"formWa\" href=\"https://wa.me/213770871850\" target=\"_blank\" rel=\"noopener\">WhatsApp</a>."
+ },
+ {
+  "h": "71d6a769",
+  "kind": "text",
+  "tag": "p",
+  "text": "Trois logiciels de santé conçus en Algérie : cabinet, clinique et centre de dialyse.",
+  "html": "Trois logiciels de santé conçus en Algérie : cabinet, clinique et centre de dialyse."
+ },
+ {
+  "h": "9a766359",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Les volets",
+  "html": "Les volets"
+ },
+ {
+  "h": "995b4a43",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Découvrir",
+  "html": "Découvrir"
+ },
+ {
+  "h": "f72fa117",
+  "kind": "text",
+  "tag": "a",
+  "text": "Présentation animée",
+  "html": "Présentation animée"
+ },
+ {
+  "h": "261096e6",
+  "kind": "text",
+  "tag": "a",
+  "text": "Affiche",
+  "html": "Affiche"
+ },
+ {
+  "h": "4db1529c",
+  "kind": "text",
+  "tag": "a",
+  "text": "atlasmedica.group@gmail.com",
+  "html": "atlasmedica.group@gmail.com"
+ },
+ {
+  "h": "d8304f26",
+  "kind": "text",
+  "tag": "span",
+  "text": "Algérie — assistance à distance",
+  "html": "Algérie — assistance à distance"
+ },
+ {
+  "h": "2d4f66d8",
+  "kind": "text",
+  "tag": "a",
+  "text": "WhatsApp",
+  "html": "WhatsApp"
+ },
+ {
+  "h": "8af89da5",
+  "kind": "text",
+  "tag": "span",
+  "text": "© 2026 ATLAS — Tous droits réservés.",
+  "html": "© 2026 ATLAS — Tous droits réservés."
+ },
+ {
+  "h": "1e4019fc",
+  "kind": "text",
+  "tag": "span",
+  "text": "AtlasMedica · AtlasClinic · Dialysemed",
+  "html": "AtlasMedica · AtlasClinic · Dialysemed"
+ },
+ {
+  "h": "78b15a7d",
+  "kind": "attr:aria-label",
+  "tag": "a",
+  "text": "ATLAS SUITE — retour à l’accueil",
+  "html": "ATLAS SUITE — retour à l’accueil"
+ },
+ {
+  "h": "d5443697",
+  "kind": "attr:aria-label",
+  "tag": "nav",
+  "text": "Navigation principale",
+  "html": "Navigation principale"
+ },
+ {
+  "h": "83b1d581",
+  "kind": "attr:aria-label",
+  "tag": "button",
+  "text": "Ouvrir le menu",
+  "html": "Ouvrir le menu"
+ },
+ {
+  "h": "2e89f7fe",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord AtlasMedica : rendez-vous et indicateurs du cabinet",
+  "html": "Tableau de bord AtlasMedica : rendez-vous et indicateurs du cabinet"
+ },
+ {
+  "h": "bcaa78cd",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord AtlasClinic : modules et activité de la clinique",
+  "html": "Tableau de bord AtlasClinic : modules et activité de la clinique"
+ },
+ {
+  "h": "8d49809a",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord Dialysemed : suivi des patients dialysés",
+  "html": "Tableau de bord Dialysemed : suivi des patients dialysés"
+ },
+ {
+  "h": "90484b6d",
+  "kind": "attr:placeholder",
+  "tag": "input",
+  "text": "Dr …",
+  "html": "Dr …"
+ },
+ {
+  "h": "3309e128",
+  "kind": "attr:placeholder",
+  "tag": "input",
+  "text": "vous@cabinet.dz",
+  "html": "vous@cabinet.dz"
+ },
+ {
+  "h": "60305700",
+  "kind": "attr:placeholder",
+  "tag": "input",
+  "text": "05 XX XX XX XX",
+  "html": "05 XX XX XX XX"
+ },
+ {
+  "h": "826e4678",
+  "kind": "attr:placeholder",
+  "tag": "textarea",
+  "text": "Parlez-nous de votre cabinet…",
+  "html": "Parlez-nous de votre cabinet…"
+ },
+ {
+  "h": "2204617d",
+  "kind": "attr:aria-label",
+  "tag": "a",
+  "text": "Discuter sur WhatsApp",
+  "html": "Discuter sur WhatsApp"
+ },
+ {
+  "h": "1793b3e2",
+  "kind": "title",
+  "tag": "title",
+  "text": "ATLAS — AtlasMedica, AtlasClinic, Dialysemed",
+  "html": "ATLAS — AtlasMedica, AtlasClinic, Dialysemed"
+ },
+ {
+  "h": "e9699fdc",
+  "kind": "meta:description",
+  "tag": "meta",
+  "text": "La suite ATLAS : AtlasMedica pour le cabinet médical, AtlasClinic pour la clinique multidisciplinaire, Dialysemed pour le suivi de dialyse. Choisissez votre volet en un clic.",
+  "html": "La suite ATLAS : AtlasMedica pour le cabinet médical, AtlasClinic pour la clinique multidisciplinaire, Dialysemed pour le suivi de dialyse. Choisissez votre volet en un clic."
+ },
+ {
+  "h": "108ead93",
+  "kind": "meta:og:title",
+  "tag": "meta",
+  "text": "ATLAS — Trois logiciels de santé",
+  "html": "ATLAS — Trois logiciels de santé"
+ },
+ {
+  "h": "46b8cdb6",
+  "kind": "meta:og:description",
+  "tag": "meta",
+  "text": "Cabinet médical, clinique multidisciplinaire, suivi de dialyse : trois volets à explorer en un clic.",
+  "html": "Cabinet médical, clinique multidisciplinaire, suivi de dialyse : trois volets à explorer en un clic."
+ },
+ {
+  "h": "789df2f1",
+  "kind": "text",
+  "tag": "span",
+  "text": "Volet 1 sur 3",
+  "html": "<span class=\"badge-dot\"></span> Volet 1 sur 3"
+ },
+ {
+  "h": "fd5ef4e6",
+  "kind": "text",
+  "tag": "h1",
+  "text": "AtlasMedica, le cabinet médical en un seul regard.",
+  "html": "AtlasMedica, <span class=\"grad-text\">le cabinet médical</span> en un seul regard."
+ },
+ {
+  "h": "68cb2294",
+  "kind": "text",
+  "tag": "p",
+  "text": "Version 2.0 disponible. Dossier patient, rendez-vous, consultation et ordonnance réunis dans une interface claire, pensée pour le médecin comme pour le secrétariat.",
+  "html": "Version 2.0 disponible. Dossier patient, rendez-vous, consultation et ordonnance réunis dans une interface claire, pensée pour le médecin comme pour le secrétariat."
+ },
+ {
+  "h": "b214b8a1",
+  "kind": "text",
+  "tag": "a",
+  "text": "Voir une démonstration",
+  "html": "Voir une démonstration"
+ },
+ {
+  "h": "4b46076e",
+  "kind": "text",
+  "tag": "a",
+  "text": "Les trois volets",
+  "html": "Les trois volets"
+ },
+ {
+  "h": "a31e0b22",
+  "kind": "text",
+  "tag": "span",
+  "text": "AtlasMedica — Tableau de bord",
+  "html": "AtlasMedica — Tableau de bord"
+ },
+ {
+  "h": "b059b572",
+  "kind": "text",
+  "tag": "span",
+  "text": "entrées de connaissance",
+  "html": "entrées de connaissance"
+ },
+ {
+  "h": "c2ada8a7",
+  "kind": "text",
+  "tag": "span",
+  "text": "arbres décisionnels",
+  "html": "arbres décisionnels"
+ },
+ {
+  "h": "02cca884",
+  "kind": "text",
+  "tag": "span",
+  "text": "scores cliniques",
+  "html": "scores cliniques"
+ },
+ {
+  "h": "e84c64ab",
+  "kind": "text",
+  "tag": "span",
+  "text": "langues d'interface",
+  "html": "langues d'interface"
+ },
+ {
+  "h": "5ccdf510",
+  "kind": "text",
+  "tag": "a",
+  "text": "Aperçu",
+  "html": "Aperçu"
+ },
+ {
+  "h": "a8dc6f71",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Du démarrage à l'ordonnance",
+  "html": "Du démarrage à <span class=\"grad-text\">l'ordonnance</span>"
+ },
+ {
+  "h": "9db249a2",
+  "kind": "text",
+  "tag": "p",
+  "text": "Huit écrans réels, sans maquette : voilà le parcours d'une consultation dans ATLASMEDICA 2.0.",
+  "html": "Huit écrans réels, sans maquette : voilà le parcours d'une consultation dans ATLASMEDICA 2.0."
+ },
+ {
+  "h": "d794eab0",
+  "kind": "text",
+  "tag": "span",
+  "text": "01DémarrageUne entrée en matière sobre et rapide.",
+  "html": "<span class=\"shot-step\">01</span><span class=\"shot-text\"><b>Démarrage</b><small>Une entrée en matière sobre et rapide.</small></span>"
+ },
+ {
+  "h": "9e76db38",
+  "kind": "text",
+  "tag": "span",
+  "text": "02ConnexionAccès sécurisé, langue et profil du cabinet.",
+  "html": "<span class=\"shot-step\">02</span><span class=\"shot-text\"><b>Connexion</b><small>Accès sécurisé, langue et profil du cabinet.</small></span>"
+ },
+ {
+  "h": "fa1d6e89",
+  "kind": "text",
+  "tag": "span",
+  "text": "03Tableau de bordRendez-vous du jour, activité et indicateurs.",
+  "html": "<span class=\"shot-step\">03</span><span class=\"shot-text\"><b>Tableau de bord</b><small>Rendez-vous du jour, activité et indicateurs.</small></span>"
+ },
+ {
+  "h": "c5980a49",
+  "kind": "text",
+  "tag": "span",
+  "text": "04PatientsRecherche, filtres, QR code et dossier en un clic.",
+  "html": "<span class=\"shot-step\">04</span><span class=\"shot-text\"><b>Patients</b><small>Recherche, filtres, QR code et dossier en un clic.</small></span>"
+ },
+ {
+  "h": "97550a95",
+  "kind": "text",
+  "tag": "span",
+  "text": "05Dossier patientLa synthèse complète, lisible en un regard.",
+  "html": "<span class=\"shot-step\">05</span><span class=\"shot-text\"><b>Dossier patient</b><small>La synthèse complète, lisible en un regard.</small></span>"
+ },
+ {
+  "h": "f1554551",
+  "kind": "text",
+  "tag": "span",
+  "text": "06Rendez-vousPlanning partagé et statuts mis à jour en direct.",
+  "html": "<span class=\"shot-step\">06</span><span class=\"shot-text\"><b>Rendez-vous</b><small>Planning partagé et statuts mis à jour en direct.</small></span>"
+ },
+ {
+  "h": "30d6d242",
+  "kind": "text",
+  "tag": "span",
+  "text": "07ConsultationExamen clinique, scores et antécédents réunis.",
+  "html": "<span class=\"shot-step\">07</span><span class=\"shot-text\"><b>Consultation</b><small>Examen clinique, scores et antécédents réunis.</small></span>"
+ },
+ {
+  "h": "ad113bcc",
+  "kind": "text",
+  "tag": "span",
+  "text": "08OrdonnancePrescriptions, posologie et impression immédiate.",
+  "html": "<span class=\"shot-step\">08</span><span class=\"shot-text\"><b>Ordonnance</b><small>Prescriptions, posologie et impression immédiate.</small></span>"
+ },
+ {
+  "h": "0db8a79a",
+  "kind": "text",
+  "tag": "p",
+  "text": "Chaque écran provient de l'application réelle, version 2.0. Voir la présentation animée ↗",
+  "html": "Chaque écran provient de l'application réelle, version 2.0. <a href=\"promo.html\" target=\"_blank\" rel=\"noopener\">Voir la présentation animée ↗</a>"
+ },
+ {
+  "h": "2ed1da1b",
+  "kind": "text",
+  "tag": "span",
+  "text": "Confort visuel",
+  "html": "Confort visuel"
+ },
+ {
+  "h": "54c16bdf",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Un mode clair, pensé pour le jour",
+  "html": "Un <span class=\"grad-text\">mode clair</span>, pensé pour le jour"
+ },
+ {
+  "h": "b0d828c5",
+  "kind": "text",
+  "tag": "p",
+  "text": "La lumière du cabinet change au fil de la journée. ATLASMEDICA propose un thème sombre et un thème clair, sans perdre la palette choisie ni la disposition des écrans.",
+  "html": "La lumière du cabinet change au fil de la journée. ATLASMEDICA propose un thème sombre et un thème clair, sans perdre la palette choisie ni la disposition des écrans."
+ },
+ {
+  "h": "862016c3",
+  "kind": "text",
+  "tag": "li",
+  "text": "Bascule en un clic depuis l'en-tête ou les paramètres",
+  "html": "Bascule en un clic depuis l'en-tête ou les paramètres"
+ },
+ {
+  "h": "3d001f99",
+  "kind": "text",
+  "tag": "li",
+  "text": "Contraste vérifié sur les tableaux, les formulaires et l'ordonnance",
+  "html": "Contraste vérifié sur les tableaux, les formulaires et l'ordonnance"
+ },
+ {
+  "h": "ed656121",
+  "kind": "text",
+  "tag": "li",
+  "text": "Choix mémorisé sur le poste, comme la palette et la langue",
+  "html": "Choix mémorisé sur le poste, comme la palette et la langue"
+ },
+ {
+  "h": "f7ca99bf",
+  "kind": "text",
+  "tag": "figcaption",
+  "text": "Tableau de bord — thème clair, palette Bleu Atlas",
+  "html": "Tableau de bord — thème clair, palette Bleu Atlas"
+ },
+ {
+  "h": "dce5eefd",
+  "kind": "text",
+  "tag": "span",
+  "text": "Modules",
+  "html": "Modules"
+ },
+ {
+  "h": "019e9f7a",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Tout le cabinet, sans dispersion",
+  "html": "Tout le cabinet, <span class=\"grad-text\">sans dispersion</span>"
+ },
+ {
+  "h": "b50508c0",
+  "kind": "text",
+  "tag": "p",
+  "text": "Des modules qui suivent le flux réel d'une journée de consultation, du premier rendez-vous au compte rendu.",
+  "html": "Des modules qui suivent le flux réel d'une journée de consultation, du premier rendez-vous au compte rendu."
+ },
+ {
+  "h": "d2a0942e",
+  "kind": "text",
+  "tag": "span",
+  "text": "Dossier patient",
+  "html": "Dossier patient"
+ },
+ {
+  "h": "3aeac5ab",
+  "kind": "text",
+  "tag": "p",
+  "text": "Antécédents, allergies, traitements en cours, constantes et QR code patient. Une synthèse claire à chaque ouverture.",
+  "html": "Antécédents, allergies, traitements en cours, constantes et QR code patient. Une synthèse claire à chaque ouverture."
+ },
+ {
+  "h": "54a0e562",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Rendez-vous",
+  "html": "Rendez-vous"
+ },
+ {
+  "h": "51bbe458",
+  "kind": "text",
+  "tag": "p",
+  "text": "Agenda du jour, statuts, appel du patient et file d'attente. Le secrétariat et le médecin travaillent sur le même planning.",
+  "html": "Agenda du jour, statuts, appel du patient et file d'attente. Le secrétariat et le médecin travaillent sur le même planning."
+ },
+ {
+  "h": "4d0367f5",
+  "kind": "text",
+  "tag": "span",
+  "text": "Consultation",
+  "html": "Consultation"
+ },
+ {
+  "h": "0ac86c2d",
+  "kind": "text",
+  "tag": "p",
+  "text": "Motif, symptômes, examen, diagnostic, constantes et scores cliniques. Tout est enregistré au même endroit, sans double saisie.",
+  "html": "Motif, symptômes, examen, diagnostic, constantes et scores cliniques. Tout est enregistré au même endroit, sans double saisie."
+ },
+ {
+  "h": "a2dce503",
+  "kind": "text",
+  "tag": "span",
+  "text": "Ordonnance",
+  "html": "Ordonnance"
+ },
+ {
+  "h": "c31b6413",
+  "kind": "text",
+  "tag": "p",
+  "text": "Référentiel médicaments, DCI, posologie et durée. Impression directe ou PDF, avec ou sans en-tête du cabinet.",
+  "html": "Référentiel médicaments, DCI, posologie et durée. Impression directe ou PDF, avec ou sans en-tête du cabinet."
+ },
+ {
+  "h": "29cf149d",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Certificats & comptes rendus",
+  "html": "Certificats &amp; comptes rendus"
+ },
+ {
+  "h": "b90c727a",
+  "kind": "text",
+  "tag": "p",
+  "text": "Certificats médicaux, demandes, exploitations et modèles. Les documents se génèrent depuis le dossier, sans ressaisie.",
+  "html": "Certificats médicaux, demandes, exploitations et modèles. Les documents se génèrent depuis le dossier, sans ressaisie."
+ },
+ {
+  "h": "65fde33b",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Paiements & statistiques",
+  "html": "Paiements &amp; statistiques"
+ },
+ {
+  "h": "ab7cb04c",
+  "kind": "text",
+  "tag": "p",
+  "text": "Honoraires, règlements, impayés et rapports d'activité. Les chiffres du mois se mettent à jour au fil des consultations.",
+  "html": "Honoraires, règlements, impayés et rapports d'activité. Les chiffres du mois se mettent à jour au fil des consultations."
+ },
+ {
+  "h": "228cb5f8",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Messagerie interne",
+  "html": "Messagerie interne"
+ },
+ {
+  "h": "f2123bbb",
+  "kind": "text",
+  "tag": "p",
+  "text": "Un canal simple entre le médecin et le secrétariat pour les appels, les urgences et les consignes du jour.",
+  "html": "Un canal simple entre le médecin et le secrétariat pour les appels, les urgences et les consignes du jour."
+ },
+ {
+  "h": "f706780e",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Sauvegardes",
+  "html": "Sauvegardes"
+ },
+ {
+  "h": "d0b5293e",
+  "kind": "text",
+  "tag": "p",
+  "text": "Vos données restent chez vous. Sauvegarde et restauration en un clic, historique conservé sur le poste serveur.",
+  "html": "Vos données restent chez vous. Sauvegarde et restauration en un clic, historique conservé sur le poste serveur."
+ },
+ {
+  "h": "4608b9e0",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Langues & apparence",
+  "html": "Langues &amp; apparence"
+ },
+ {
+  "h": "42188349",
+  "kind": "text",
+  "tag": "p",
+  "text": "Français, arabe et anglais. 18 palettes prédéfinies et 10 couleurs personnalisées pour adapter l'interface à votre cabinet.",
+  "html": "Français, arabe et anglais. 18 palettes prédéfinies et 10 couleurs personnalisées pour adapter l'interface à votre cabinet."
+ },
+ {
+  "h": "dee96c30",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Une consultation qui suit votre raisonnement",
+  "html": "Une consultation qui suit <span class=\"grad-text\">votre raisonnement</span>"
+ },
+ {
+  "h": "74e6841e",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le dossier s'ouvre avec le patient déjà sélectionné. Vous saisissez le motif, l'examen et le diagnostic ; les antécédents, les constantes et les scores restent à portée de main.",
+  "html": "Le dossier s'ouvre avec le patient déjà sélectionné. Vous saisissez le motif, l'examen et le diagnostic ; les antécédents, les constantes et les scores restent à portée de main."
+ },
+ {
+  "h": "907f9f08",
+  "kind": "text",
+  "tag": "li",
+  "text": "Antécédents, allergies et traitements rappelés dans le formulaire",
+  "html": "Antécédents, allergies et traitements rappelés dans le formulaire"
+ },
+ {
+  "h": "c1b6fcab",
+  "kind": "text",
+  "tag": "li",
+  "text": "Constantes et scores cliniques enregistrés avec la consultation",
+  "html": "Constantes et scores cliniques enregistrés avec la consultation"
+ },
+ {
+  "h": "06674a5e",
+  "kind": "text",
+  "tag": "li",
+  "text": "Aide au diagnostic et red flags pour les cas ambigus",
+  "html": "Aide au diagnostic et red flags pour les cas ambigus"
+ },
+ {
+  "h": "d1c8a60e",
+  "kind": "text",
+  "tag": "li",
+  "text": "Compte rendu et certificats générés depuis la même fiche",
+  "html": "Compte rendu et certificats générés depuis la même fiche"
+ },
+ {
+  "h": "e5a7223f",
+  "kind": "text",
+  "tag": "a",
+  "text": "Revoir les écrans →",
+  "html": "Revoir les écrans <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "h": "7b9c8ce1",
+  "kind": "text",
+  "tag": "h2",
+  "text": "L'ordonnance prête, avant le patient",
+  "html": "L'ordonnance prête, <span class=\"grad-text\">avant le patient</span>"
+ },
+ {
+  "h": "50d4968d",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le référentiel médicament propose la forme, la posologie et la durée. L'ordonnance se remplit au fil de la consultation, puis s'imprime ou s'exporte en PDF.",
+  "html": "Le référentiel médicament propose la forme, la posologie et la durée. L'ordonnance se remplit au fil de la consultation, puis s'imprime ou s'exporte en PDF."
+ },
+ {
+  "h": "5ce2b618",
+  "kind": "text",
+  "tag": "li",
+  "text": "Recherche par nom, DCI ou forme galénique",
+  "html": "Recherche par nom, DCI ou forme galénique"
+ },
+ {
+  "h": "4232acbe",
+  "kind": "text",
+  "tag": "li",
+  "text": "Posologies et durées proposées, modifiables en un geste",
+  "html": "Posologies et durées proposées, modifiables en un geste"
+ },
+ {
+  "h": "90f0060c",
+  "kind": "text",
+  "tag": "li",
+  "text": "Reprise des médicaments en cours en un clic",
+  "html": "Reprise des médicaments en cours en un clic"
+ },
+ {
+  "h": "bf411e5a",
+  "kind": "text",
+  "tag": "li",
+  "text": "Impression avec en-tête du cabinet ou PDF serveur",
+  "html": "Impression avec en-tête du cabinet ou PDF serveur"
+ },
+ {
+  "h": "e6ec16eb",
+  "kind": "text",
+  "tag": "a",
+  "text": "Demander une démonstration →",
+  "html": "Demander une démonstration <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "h": "43c5c749",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Le dossier complet, lisible en un regard",
+  "html": "Le dossier complet, <span class=\"grad-text\">lisible en un regard</span>"
+ },
+ {
+  "h": "123ff086",
+  "kind": "text",
+  "tag": "p",
+  "text": "La fiche synthétique rassemble l'essentiel : antécédents, médicaments en cours, dernières constantes et dernière consultation. Plus besoin de parcourir des onglets pour retrouver une information.",
+  "html": "La fiche synthétique rassemble l'essentiel : antécédents, médicaments en cours, dernières constantes et dernière consultation. Plus besoin de parcourir des onglets pour retrouver une information."
+ },
+ {
+  "h": "9f723e99",
+  "kind": "text",
+  "tag": "li",
+  "text": "Synthèse claire des antécédents et des allergies",
+  "html": "Synthèse claire des antécédents et des allergies"
+ },
+ {
+  "h": "6d904df2",
+  "kind": "text",
+  "tag": "li",
+  "text": "Ordonnances datées et médicaments en cours",
+  "html": "Ordonnances datées et médicaments en cours"
+ },
+ {
+  "h": "2a930e9e",
+  "kind": "text",
+  "tag": "li",
+  "text": "Courbe des constantes et historique des consultations",
+  "html": "Courbe des constantes et historique des consultations"
+ },
+ {
+  "h": "44ad250e",
+  "kind": "text",
+  "tag": "li",
+  "text": "QR code patient pour un accès rapide au dossier",
+  "html": "QR code patient pour un accès rapide au dossier"
+ },
+ {
+  "h": "1465285d",
+  "kind": "text",
+  "tag": "a",
+  "text": "Voir le dossier en grand →",
+  "html": "Voir le dossier en grand <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "h": "4ba98f6a",
+  "kind": "text",
+  "tag": "span",
+  "text": "Version 2.0",
+  "html": "Version 2.0"
+ },
+ {
+  "h": "b771528d",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Ce qui change au quotidien",
+  "html": "Ce qui change <span class=\"grad-text\">au quotidien</span>"
+ },
+ {
+  "h": "c14f78f5",
+  "kind": "text",
+  "tag": "p",
+  "text": "Une refonte de l'expérience, pas seulement des couleurs : l'interface a été repensée pour tenir sur tous les écrans et réduire les gestes inutiles.",
+  "html": "Une refonte de l'expérience, pas seulement des couleurs : l'interface a été repensée pour tenir sur tous les écrans et réduire les gestes inutiles."
+ },
+ {
+  "h": "8ccd08cd",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Interface apaisée",
+  "html": "Interface apaisée"
+ },
+ {
+  "h": "b86a138b",
+  "kind": "text",
+  "tag": "p",
+  "text": "Moins de bruit visuel, plus d'espace, une hiérarchie claire entre le dossier, le rendez-vous et la consultation.",
+  "html": "Moins de bruit visuel, plus d'espace, une hiérarchie claire entre le dossier, le rendez-vous et la consultation."
+ },
+ {
+  "h": "a531746f",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Fenêtre adaptative",
+  "html": "Fenêtre adaptative"
+ },
+ {
+  "h": "705bf3c8",
+  "kind": "text",
+  "tag": "p",
+  "text": "L'application s'ajuste à la résolution et à la mise à l'échelle de Windows, sans jamais dépasser le bas de l'écran.",
+  "html": "L'application s'ajuste à la résolution et à la mise à l'échelle de Windows, sans jamais dépasser le bas de l'écran."
+ },
+ {
+  "h": "0b76b23d",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Sidebar rétractable",
+  "html": "Sidebar rétractable"
+ },
+ {
+  "h": "c652eb3e",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le menu se replie en un rail d'icônes et réapparaît au survol. Plus d'espace pour les tableaux et les formulaires.",
+  "html": "Le menu se replie en un rail d'icônes et réapparaît au survol. Plus d'espace pour les tableaux et les formulaires."
+ },
+ {
+  "h": "6350ca0f",
+  "kind": "text",
+  "tag": "h3",
+  "text": "18 palettes + 10 couleurs",
+  "html": "18 palettes + 10 couleurs"
+ },
+ {
+  "h": "b7717ea0",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le bleu Atlas devient la palette de référence. Chaque cabinet peut composer la sienne et la retrouver au prochain lancement.",
+  "html": "Le bleu Atlas devient la palette de référence. Chaque cabinet peut composer la sienne et la retrouver au prochain lancement."
+ },
+ {
+  "h": "14d6b815",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Édition secrétaire",
+  "html": "Édition secrétaire"
+ },
+ {
+  "h": "7a214834",
+  "kind": "text",
+  "tag": "p",
+  "text": "Un binaire dédié au secrétariat : patients, rendez-vous, paiements et messagerie, avec les bons droits dès l'ouverture.",
+  "html": "Un binaire dédié au secrétariat : patients, rendez-vous, paiements et messagerie, avec les bons droits dès l'ouverture."
+ },
+ {
+  "h": "615ed9d1",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Ordonnance pré-remplie",
+  "html": "Ordonnance pré-remplie"
+ },
+ {
+  "h": "48da0ae3",
+  "kind": "text",
+  "tag": "p",
+  "text": "Les traitements en cours et la posologie sont repris automatiquement, pour une ordonnance prête en deux clics.",
+  "html": "Les traitements en cours et la posologie sont repris automatiquement, pour une ordonnance prête en deux clics."
+ },
+ {
+  "h": "4502db4f",
+  "kind": "text",
+  "tag": "a",
+  "text": "Éditions",
+  "html": "Éditions"
+ },
+ {
+  "h": "5a1fe4b5",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Deux binaires, un même cabinet",
+  "html": "Deux binaires, <span class=\"grad-text\">un même cabinet</span>"
+ },
+ {
+  "h": "b7d38b0d",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le médecin et le secrétariat partagent les mêmes données, chacun avec l'interface et les droits qui lui correspondent.",
+  "html": "Le médecin et le secrétariat partagent les mêmes données, chacun avec l'interface et les droits qui lui correspondent."
+ },
+ {
+  "h": "2a76b34b",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Édition Médecin",
+  "html": "Édition Médecin"
+ },
+ {
+  "h": "2d6f4702",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le poste de consultation complet.",
+  "html": "Le poste de consultation complet."
+ },
+ {
+  "h": "a87e97c3",
+  "kind": "text",
+  "tag": "li",
+  "text": "Dossier patient, consultations et ordonnances",
+  "html": "Dossier patient, consultations et ordonnances"
+ },
+ {
+  "h": "4f66067d",
+  "kind": "text",
+  "tag": "li",
+  "text": "Certificats, scores et aide au diagnostic",
+  "html": "Certificats, scores et aide au diagnostic"
+ },
+ {
+  "h": "188d8037",
+  "kind": "text",
+  "tag": "li",
+  "text": "Statistiques, sauvegardes et paramètres",
+  "html": "Statistiques, sauvegardes et paramètres"
+ },
+ {
+  "h": "b8369370",
+  "kind": "text",
+  "tag": "li",
+  "text": "Téléconsultation et messagerie du cabinet",
+  "html": "Téléconsultation et messagerie du cabinet"
+ },
+ {
+  "h": "49b06ab5",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Édition Secrétaire",
+  "html": "Édition Secrétaire"
+ },
+ {
+  "h": "b51a3567",
+  "kind": "text",
+  "tag": "p",
+  "text": "L'accueil et le planning, sans surcharge.",
+  "html": "L'accueil et le planning, sans surcharge."
+ },
+ {
+  "h": "f26c5b9a",
+  "kind": "text",
+  "tag": "li",
+  "text": "Accueil des patients et création de dossier",
+  "html": "Accueil des patients et création de dossier"
+ },
+ {
+  "h": "4a963730",
+  "kind": "text",
+  "tag": "li",
+  "text": "Rendez-vous, statuts et salle d'attente",
+  "html": "Rendez-vous, statuts et salle d'attente"
+ },
+ {
+  "h": "63d8646b",
+  "kind": "text",
+  "tag": "li",
+  "text": "Paiements, impayés et encaissements",
+  "html": "Paiements, impayés et encaissements"
+ },
+ {
+  "h": "6150970d",
+  "kind": "text",
+  "tag": "li",
+  "text": "Messagerie interne avec le médecin",
+  "html": "Messagerie interne avec le médecin"
+ },
+ {
+  "h": "46756750",
+  "kind": "text",
+  "tag": "a",
+  "text": "Découvrir l'édition",
+  "html": "Découvrir l'édition"
+ },
+ {
+  "h": "f7c1c756",
+  "kind": "text",
+  "tag": "span",
+  "text": "Poste secrétaire",
+  "html": "Poste secrétaire"
+ },
+ {
+  "h": "1f17b7cb",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Un second poste, relié au cabinet",
+  "html": "Un second poste, <span class=\"grad-text\">relié au cabinet</span>"
+ },
+ {
+  "h": "00a6ebc0",
+  "kind": "text",
+  "tag": "p",
+  "text": "AtlasMedica Secrétaire est une application à part entière, installée sur l'ordinateur de l'accueil. Elle se connecte au poste du médecin par le réseau local, partage les mêmes patients et ne stocke aucune donnée sur son propre disque.",
+  "html": "AtlasMedica Secrétaire est une application à part entière, installée sur l'ordinateur de l'accueil. Elle se connecte au poste du médecin par le réseau local, partage les mêmes patients et ne stocke aucune donnée sur son propre disque."
+ },
+ {
+  "h": "049e1380",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Le médecin ouvre l'appairage",
+  "html": "Le médecin ouvre l'appairage"
+ },
+ {
+  "h": "0366285e",
+  "kind": "text",
+  "tag": "p",
+  "text": "Dans Paramètres → Connexion, il démarre l'écoute. Un code à 6 chiffres s'affiche : valable 5 minutes, utilisable une seule fois et renouvelé automatiquement.",
+  "html": "Dans Paramètres → Connexion, il démarre l'écoute. Un code à 6 chiffres s'affiche : valable 5 minutes, utilisable une seule fois et renouvelé automatiquement."
+ },
+ {
+  "h": "94ad6df2",
+  "kind": "text",
+  "tag": "h3",
+  "text": "La secrétaire rejoint le cabinet",
+  "html": "La secrétaire rejoint le cabinet"
+ },
+ {
+  "h": "f3f18132",
+  "kind": "text",
+  "tag": "p",
+  "text": "Sur son poste, elle choisit « Rejoindre un cabinet ». L'application détecte le poste médecin sur le réseau local ; à défaut, l'adresse IP se saisit à la main.",
+  "html": "Sur son poste, elle choisit « Rejoindre un cabinet ». L'application détecte le poste médecin sur le réseau local ; à défaut, l'adresse IP se saisit à la main."
+ },
+ {
+  "h": "0ea92097",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Un compte nominatif, jamais MySQL",
+  "html": "Un compte nominatif, jamais MySQL"
+ },
+ {
+  "h": "abf2b297",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le code validé crée un compte API « assistant ». Aucun identifiant de base n'est communiqué, et le poste se révoque à tout moment depuis le poste médecin.",
+  "html": "Le code validé crée un compte API « assistant ». Aucun identifiant de base n'est communiqué, et le poste se révoque à tout moment depuis le poste médecin."
+ },
+ {
+  "h": "a9d9c3e1",
+  "kind": "text",
+  "tag": "p",
+  "text": "Connexion uniquement sur le réseau local du cabinet : ni cloud, ni ouverture de port sur Internet. Le poste secrétaire n'a pas de base de données locale.",
+  "html": "Connexion uniquement sur le réseau local du cabinet : ni cloud, ni ouverture de port sur Internet. Le poste secrétaire n'a pas de base de données locale."
+ },
+ {
+  "h": "69a6d0b4",
+  "kind": "text",
+  "tag": "span",
+  "text": "Au quotidien",
+  "html": "Au quotidien"
+ },
+ {
+  "h": "76d5ce40",
+  "kind": "text",
+  "tag": "h2",
+  "text": "L'accueil, sans surcharge",
+  "html": "L'accueil, <span class=\"grad-text\">sans surcharge</span>"
+ },
+ {
+  "h": "1bb01846",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le compte secrétaire ouvre l'interface d'accueil, avec les seuls modules utiles au secrétariat. Les écrans médicaux restent réservés au médecin, côté interface comme côté API.",
+  "html": "Le compte secrétaire ouvre l'interface d'accueil, avec les seuls modules utiles au secrétariat. Les écrans médicaux restent réservés au médecin, côté interface comme côté API."
+ },
+ {
+  "h": "02d484a3",
+  "kind": "text",
+  "tag": "li",
+  "text": "Tableau de bord : rendez-vous du jour, patients en salle, terminés et absents",
+  "html": "Tableau de bord : rendez-vous du jour, patients en salle, terminés et absents"
+ },
+ {
+  "h": "d937ceff",
+  "kind": "text",
+  "tag": "li",
+  "text": "Accueil patient : scan du QR code ou saisie du code dossier, puis passage en salle",
+  "html": "Accueil patient : scan du QR code ou saisie du code dossier, puis passage en salle"
+ },
+ {
+  "h": "f5d5ce53",
+  "kind": "text",
+  "tag": "li",
+  "text": "Patients : recherche, création et mise à jour du dossier",
+  "html": "Patients : recherche, création et mise à jour du dossier"
+ },
+ {
+  "h": "8abf4e4f",
+  "kind": "text",
+  "tag": "li",
+  "text": "Rendez-vous : planning, prise de rendez-vous et changement de statut en un clic",
+  "html": "Rendez-vous : planning, prise de rendez-vous et changement de statut en un clic"
+ },
+ {
+  "h": "e57210ad",
+  "kind": "text",
+  "tag": "li",
+  "text": "Paiements : honoraires, statut, moyen, montant reçu, impayés et examens complémentaires",
+  "html": "Paiements : honoraires, statut, moyen, montant reçu, impayés et examens complémentaires"
+ },
+ {
+  "h": "29ad3a65",
+  "kind": "text",
+  "tag": "li",
+  "text": "Messagerie interne avec le médecin, selon l'offre active",
+  "html": "Messagerie interne avec le médecin, selon l'offre active"
+ },
+ {
+  "h": "4069206d",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Droits du compte secrétaire",
+  "html": "Droits du compte secrétaire"
+ },
+ {
+  "h": "10d5b71f",
+  "kind": "text",
+  "tag": "p",
+  "text": "Un accès limité, vérifié côté serveur.",
+  "html": "Un accès limité, vérifié côté serveur."
+ },
+ {
+  "h": "65134e95",
+  "kind": "text",
+  "tag": "li",
+  "text": "Consultations, ordonnances et certificats : masqués",
+  "html": "Consultations, ordonnances et certificats : masqués"
+ },
+ {
+  "h": "21c8e727",
+  "kind": "text",
+  "tag": "li",
+  "text": "Statistiques financières, médicaments et sauvegardes : masqués",
+  "html": "Statistiques financières, médicaments et sauvegardes : masqués"
+ },
+ {
+  "h": "519f29be",
+  "kind": "text",
+  "tag": "li",
+  "text": "Utilisateurs et paramètres sensibles : réservés au médecin",
+  "html": "Utilisateurs et paramètres sensibles : réservés au médecin"
+ },
+ {
+  "h": "837eef74",
+  "kind": "text",
+  "tag": "li",
+  "text": "Données et sauvegardes conservées sur le poste du médecin",
+  "html": "Données et sauvegardes conservées sur le poste du médecin"
+ },
+ {
+  "h": "7aaeaf0d",
+  "kind": "text",
+  "tag": "li",
+  "text": "Révocation immédiate du poste depuis Paramètres → Connexion",
+  "html": "Révocation immédiate du poste depuis Paramètres → Connexion"
+ },
+ {
+  "h": "83aac7ae",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le poste secrétaire ne contient ni base de données ni identifiant MySQL. S'il est perdu ou remplacé, le poste médecin révoque son accès en un clic.",
+  "html": "Le poste secrétaire ne contient ni base de données ni identifiant MySQL. S'il est perdu ou remplacé, le poste médecin révoque son accès en un clic."
+ },
+ {
+  "h": "321b5e76",
+  "kind": "text",
+  "tag": "span",
+  "text": "Coulisses",
+  "html": "Coulisses"
+ },
+ {
+  "h": "08c1f580",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Deux consoles, le cabinet sous contrôle",
+  "html": "Deux consoles, <span class=\"grad-text\">le cabinet sous contrôle</span>"
+ },
+ {
+  "h": "1965ac76",
+  "kind": "text",
+  "tag": "p",
+  "text": "Derrière les postes de consultation, deux outils discrets veillent sur les comptes et les licences du cabinet.",
+  "html": "Derrière les postes de consultation, deux outils discrets veillent sur les comptes et les licences du cabinet."
+ },
+ {
+  "h": "6488c20d",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Console serveur",
+  "html": "Console serveur"
+ },
+ {
+  "h": "81c17056",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le poste qui héberge la base du cabinet.",
+  "html": "Le poste qui héberge la base du cabinet."
+ },
+ {
+  "h": "a1e653bf",
+  "kind": "text",
+  "tag": "li",
+  "text": "Comptes du cabinet, rôles et statuts",
+  "html": "Comptes du cabinet, rôles et statuts"
+ },
+ {
+  "h": "725b20b6",
+  "kind": "text",
+  "tag": "li",
+  "text": "Connexions MySQL et sessions en direct",
+  "html": "Connexions MySQL et sessions en direct"
+ },
+ {
+  "h": "1cec93d9",
+  "kind": "text",
+  "tag": "li",
+  "text": "Postes secrétaires appariés sur le réseau",
+  "html": "Postes secrétaires appariés sur le réseau"
+ },
+ {
+  "h": "478ae09b",
+  "kind": "text",
+  "tag": "li",
+  "text": "Explorateur de la base locale, requête par requête",
+  "html": "Explorateur de la base locale, requête par requête"
+ },
+ {
+  "h": "b285d9ab",
+  "kind": "text",
+  "tag": "a",
+  "text": "En savoir plus",
+  "html": "En savoir plus"
+ },
+ {
+  "h": "130bce91",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Admin licences",
+  "html": "Admin licences"
+ },
+ {
+  "h": "4bddad2c",
+  "kind": "text",
+  "tag": "p",
+  "text": "L'émission des licences, signées et traçables.",
+  "html": "L'émission des licences, signées et traçables."
+ },
+ {
+  "h": "da0fbac9",
+  "kind": "text",
+  "tag": "li",
+  "text": "Licences signées Ed25519, vérifiées par l'application",
+  "html": "Licences signées Ed25519, vérifiées par l'application"
+ },
+ {
+  "h": "991d1705",
+  "kind": "text",
+  "tag": "li",
+  "text": "Éditions, durées et dates d'expiration",
+  "html": "Éditions, durées et dates d'expiration"
+ },
+ {
+  "h": "37202c84",
+  "kind": "text",
+  "tag": "li",
+  "text": "Historique commercial et fiche client",
+  "html": "Historique commercial et fiche client"
+ },
+ {
+  "h": "34a04b7f",
+  "kind": "text",
+  "tag": "li",
+  "text": "Clé privée conservée hors du poste de consultation",
+  "html": "Clé privée conservée hors du poste de consultation"
+ },
+ {
+  "h": "95380379",
+  "kind": "text",
+  "tag": "a",
+  "text": "Tarifs",
+  "html": "Tarifs"
+ },
+ {
+  "h": "d72d2600",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Trois offres, un choix simple",
+  "html": "Trois offres, <span class=\"grad-text\">un choix simple</span>"
+ },
+ {
+  "h": "d9efc8f7",
+  "kind": "text",
+  "tag": "p",
+  "text": "Une seule question : combien de personnes travaillent au cabinet ? Le mensuel est sans engagement ; la licence à vie existe pour ceux qui préfèrent payer une fois.",
+  "html": "Une seule question : combien de personnes travaillent au cabinet ? Le mensuel est sans engagement ; la licence à vie existe pour ceux qui préfèrent payer une fois."
+ },
+ {
+  "h": "64dbd28d",
+  "kind": "text",
+  "tag": "li",
+  "text": "1Vous êtes seulBASE",
+  "html": "<span class=\"offer-step\">1</span><b>Vous êtes seul</b><span>BASE</span>"
+ },
+ {
+  "h": "6def2728",
+  "kind": "text",
+  "tag": "li",
+  "text": "2Vous avez un secrétariatEXTRA",
+  "html": "<span class=\"offer-step\">2</span><b>Vous avez un secrétariat</b><span>EXTRA</span>"
+ },
+ {
+  "h": "0870239c",
+  "kind": "text",
+  "tag": "li",
+  "text": "3Plusieurs praticiensFULL OPTION",
+  "html": "<span class=\"offer-step\">3</span><b>Plusieurs praticiens</b><span>FULL OPTION</span>"
+ },
+ {
+  "h": "1b8a9735",
+  "kind": "text",
+  "tag": "h3",
+  "text": "BASE",
+  "html": "BASE"
+ },
+ {
+  "h": "5911435c",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le cabinet individuel",
+  "html": "Le cabinet individuel"
+ },
+ {
+  "h": "e592abb9",
+  "kind": "text",
+  "tag": "small",
+  "text": "Sur devis",
+  "html": "Sur devis"
+ },
+ {
+  "h": "47f60c00",
+  "kind": "text",
+  "tag": "li",
+  "text": "Patients & consultations",
+  "html": "Patients &amp; consultations"
+ },
+ {
+  "h": "e0ee01f9",
+  "kind": "text",
+  "tag": "li",
+  "text": "Rendez-vous & calendrier",
+  "html": "Rendez-vous &amp; calendrier"
+ },
+ {
+  "h": "8fa49138",
+  "kind": "text",
+  "tag": "li",
+  "text": "Prescriptions simples",
+  "html": "Prescriptions simples"
+ },
+ {
+  "h": "bcd1605a",
+  "kind": "text",
+  "tag": "li",
+  "text": "Honoraires & paiements",
+  "html": "Honoraires &amp; paiements"
+ },
+ {
+  "h": "23d50515",
+  "kind": "text",
+  "tag": "li",
+  "text": "Sauvegarde / restauration",
+  "html": "Sauvegarde / restauration"
+ },
+ {
+  "h": "5818ef0e",
+  "kind": "text",
+  "tag": "a",
+  "text": "Choisir BASE",
+  "html": "Choisir BASE"
+ },
+ {
+  "h": "ef7bdfc5",
+  "kind": "text",
+  "tag": "span",
+  "text": "Recommandé",
+  "html": "Recommandé"
+ },
+ {
+  "h": "a13fc228",
+  "kind": "text",
+  "tag": "h3",
+  "text": "EXTRA",
+  "html": "EXTRA"
+ },
+ {
+  "h": "8799b8f9",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le cabinet avec secrétariat",
+  "html": "Le cabinet avec secrétariat"
+ },
+ {
+  "h": "afe99b44",
+  "kind": "text",
+  "tag": "small",
+  "text": "DA / mois",
+  "html": "DA / mois"
+ },
+ {
+  "h": "a09e2f95",
+  "kind": "text",
+  "tag": "li",
+  "text": "Tout BASE",
+  "html": "Tout BASE"
+ },
+ {
+  "h": "f72300d8",
+  "kind": "text",
+  "tag": "li",
+  "text": "Poste secrétaire compatible",
+  "html": "Poste secrétaire compatible"
+ },
+ {
+  "h": "19121a83",
+  "kind": "text",
+  "tag": "li",
+  "text": "Certificats & scores cliniques",
+  "html": "Certificats &amp; scores cliniques"
+ },
+ {
+  "h": "043083d5",
+  "kind": "text",
+  "tag": "li",
+  "text": "Référentiel et prescriptions DCI",
+  "html": "Référentiel et prescriptions DCI"
+ },
+ {
+  "h": "5fc0206b",
+  "kind": "text",
+  "tag": "li",
+  "text": "QR patient, file d'attente, stats",
+  "html": "QR patient, file d'attente, stats"
+ },
+ {
+  "h": "6dbbbdc5",
+  "kind": "text",
+  "tag": "li",
+  "text": "Thème, 3 langues, téléconsultation",
+  "html": "Thème, 3 langues, téléconsultation"
+ },
+ {
+  "h": "25c168a1",
+  "kind": "text",
+  "tag": "a",
+  "text": "Choisir EXTRA",
+  "html": "Choisir EXTRA"
+ },
+ {
+  "h": "ad6d7f28",
+  "kind": "text",
+  "tag": "h3",
+  "text": "FULL OPTION",
+  "html": "FULL OPTION"
+ },
+ {
+  "h": "96723fbd",
+  "kind": "text",
+  "tag": "p",
+  "text": "La clinique, plusieurs postes",
+  "html": "La clinique, plusieurs postes"
+ },
+ {
+  "h": "f4623ec8",
+  "kind": "text",
+  "tag": "li",
+  "text": "Tout EXTRA",
+  "html": "Tout EXTRA"
+ },
+ {
+  "h": "d459b596",
+  "kind": "text",
+  "tag": "li",
+  "text": "Multi-utilisateurs & rôles",
+  "html": "Multi-utilisateurs &amp; rôles"
+ },
+ {
+  "h": "1bce67e9",
+  "kind": "text",
+  "tag": "li",
+  "text": "Permissions granulaires",
+  "html": "Permissions granulaires"
+ },
+ {
+  "h": "7e7102fc",
+  "kind": "text",
+  "tag": "li",
+  "text": "Ordonnance QR clinique",
+  "html": "Ordonnance QR clinique"
+ },
+ {
+  "h": "f58149a1",
+  "kind": "text",
+  "tag": "li",
+  "text": "Statistiques financières avancées",
+  "html": "Statistiques financières avancées"
+ },
+ {
+  "h": "36c36906",
+  "kind": "text",
+  "tag": "li",
+  "text": "Support 24/7 + formation 2 jours",
+  "html": "Support 24/7 + formation 2 jours"
+ },
+ {
+  "h": "4cb5d661",
+  "kind": "text",
+  "tag": "a",
+  "text": "Choisir FULL OPTION",
+  "html": "Choisir FULL OPTION"
+ },
+ {
+  "h": "e2f66eba",
+  "kind": "text",
+  "tag": "span",
+  "text": "Paiement unique",
+  "html": "Paiement unique"
+ },
+ {
+  "h": "5f31dc47",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Licence à vie — 100 000 DA",
+  "html": "Licence à vie — 100 000 DA"
+ },
+ {
+  "h": "59d940ec",
+  "kind": "text",
+  "tag": "p",
+  "text": "Tout FULL OPTION, sans abonnement : mises à jour à vie, migration des données et assistance prioritaire.",
+  "html": "Tout FULL OPTION, sans abonnement : mises à jour à vie, migration des données et assistance prioritaire."
+ },
+ {
+  "h": "fea7e949",
+  "kind": "text",
+  "tag": "a",
+  "text": "Choisir la licence à vie",
+  "html": "Choisir la licence à vie"
+ },
+ {
+  "h": "a1c22090",
+  "kind": "text",
+  "tag": "p",
+  "text": "Site web, domaine, formation sur site ou projet sur mesure : demandez un devis.",
+  "html": "Site web, domaine, formation sur site ou projet sur mesure : <a href=\"#contact\">demandez un devis</a>."
+ },
+ {
+  "h": "d19c9bf3",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Testez ATLASMEDICA 2.0 pendant 7 jours",
+  "html": "Testez ATLASMEDICA 2.0 pendant 7 jours"
+ },
+ {
+  "h": "6c024d22",
+  "kind": "text",
+  "tag": "p",
+  "text": "Toutes les fonctionnalités FULL OPTION, sans engagement et sans carte bancaire.",
+  "html": "Toutes les fonctionnalités FULL OPTION, sans engagement et sans carte bancaire."
+ },
+ {
+  "h": "1cc10c8f",
+  "kind": "text",
+  "tag": "a",
+  "text": "Lancer l'essai",
+  "html": "Lancer l'essai"
+ },
+ {
+  "h": "6ff8b48e",
+  "kind": "text",
+  "tag": "a",
+  "text": "FAQ",
+  "html": "FAQ"
+ },
+ {
+  "h": "67675c67",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Questions fréquentes",
+  "html": "Questions <span class=\"grad-text\">fréquentes</span>"
+ },
+ {
+  "h": "efacfaab",
+  "kind": "text",
+  "tag": "summary",
+  "text": "Où sont stockées mes données ?",
+  "html": "Où sont stockées mes données ?"
+ },
+ {
+  "h": "28a58858",
+  "kind": "text",
+  "tag": "p",
+  "text": "Sur votre propre poste serveur. Vous gardez le contrôle total et pouvez sauvegarder ou restaurer en un clic, sans dépendre d'un service extérieur.",
+  "html": "Sur votre propre poste serveur. Vous gardez le contrôle total et pouvez sauvegarder ou restaurer en un clic, sans dépendre d'un service extérieur."
+ },
+ {
+  "h": "704d9adc",
+  "kind": "text",
+  "tag": "summary",
+  "text": "Y a-t-il une période d'essai ?",
+  "html": "Y a-t-il une période d'essai ?"
+ },
+ {
+  "h": "2a09dd2f",
+  "kind": "text",
+  "tag": "p",
+  "text": "Oui, 7 jours gratuits avec toutes les fonctionnalités FULL OPTION, sans carte bancaire. Vos données sont conservées si vous souscrivez.",
+  "html": "Oui, 7 jours gratuits avec toutes les fonctionnalités FULL OPTION, sans carte bancaire. Vos données sont conservées si vous souscrivez."
+ },
+ {
+  "h": "142a807d",
+  "kind": "text",
+  "tag": "summary",
+  "text": "Quelle est la différence entre les éditions Médecin et Secrétaire ?",
+  "html": "Quelle est la différence entre les éditions Médecin et Secrétaire ?"
+ },
+ {
+  "h": "b474facf",
+  "kind": "text",
+  "tag": "p",
+  "text": "Les deux partagent les mêmes données. L'édition Médecin ouvre la consultation, les ordonnances et les statistiques ; l'édition Secrétaire se concentre sur l'accueil, les rendez-vous et les paiements.",
+  "html": "Les deux partagent les mêmes données. L'édition Médecin ouvre la consultation, les ordonnances et les statistiques ; l'édition Secrétaire se concentre sur l'accueil, les rendez-vous et les paiements."
+ },
+ {
+  "h": "2c2c0db0",
+  "kind": "text",
+  "tag": "summary",
+  "text": "L'application s'adapte-t-elle à mon écran ?",
+  "html": "L'application s'adapte-t-elle à mon écran ?"
+ },
+ {
+  "h": "a2a90c60",
+  "kind": "text",
+  "tag": "p",
+  "text": "Oui. La fenêtre se dimensionne sur la zone utile de l'écran et tient compte de la mise à l'échelle de Windows. La version 2.0 corrige les débordements sur les écrans 1366×768 et 1024×768.",
+  "html": "Oui. La fenêtre se dimensionne sur la zone utile de l'écran et tient compte de la mise à l'échelle de Windows. La version 2.0 corrige les débordements sur les écrans 1366×768 et 1024×768."
+ },
+ {
+  "h": "66f3b8f0",
+  "kind": "text",
+  "tag": "summary",
+  "text": "L'IA remplace-t-elle mon jugement ?",
+  "html": "L'IA remplace-t-elle mon jugement ?"
+ },
+ {
+  "h": "b3cdfba6",
+  "kind": "text",
+  "tag": "p",
+  "text": "Non. C'est une aide à la réflexion clinique : elle propose un diagnostic différentiel argumenté, signale les red flags et rappelle qu'elle ne remplace pas le praticien.",
+  "html": "Non. C'est une aide à la réflexion clinique : elle propose un diagnostic différentiel argumenté, signale les red flags et rappelle qu'elle ne remplace pas le praticien."
+ },
+ {
+  "h": "e85a9ec5",
+  "kind": "text",
+  "tag": "summary",
+  "text": "Mes patients doivent-ils installer un logiciel pour la téléconsultation ?",
+  "html": "Mes patients doivent-ils installer un logiciel pour la téléconsultation ?"
+ },
+ {
+  "h": "a455a81a",
+  "kind": "text",
+  "tag": "p",
+  "text": "Non. Ils ouvrent simplement le lien de la salle dans leur navigateur.",
+  "html": "Non. Ils ouvrent simplement le lien de la salle dans leur navigateur."
+ },
+ {
+  "h": "4dc03f11",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le logiciel médical du cabinet, du rendez-vous à l'ordonnance. Conçu en Algérie, pour les médecins et les secrétariats.",
+  "html": "Le logiciel médical du cabinet, du rendez-vous à l'ordonnance. Conçu en Algérie, pour les médecins et les secrétariats."
+ },
+ {
+  "h": "d752b4d9",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Produit",
+  "html": "Produit"
+ },
+ {
+  "h": "07271b57",
+  "kind": "text",
+  "tag": "a",
+  "text": "Nouveautés 2.0",
+  "html": "Nouveautés 2.0"
+ },
+ {
+  "h": "4c9055dd",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Entreprise",
+  "html": "Entreprise"
+ },
+ {
+  "h": "24a51570",
+  "kind": "text",
+  "tag": "a",
+  "text": "Consoles",
+  "html": "Consoles"
+ },
+ {
+  "h": "d38b7292",
+  "kind": "text",
+  "tag": "span",
+  "text": "© 2026 ATLASMEDICA — Tous droits réservés.",
+  "html": "© 2026 ATLASMEDICA — Tous droits réservés."
+ },
+ {
+  "h": "e8fb821a",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord AtlasMedica : rendez-vous, consultations et indicateurs du cabinet",
+  "html": "Tableau de bord AtlasMedica : rendez-vous, consultations et indicateurs du cabinet"
+ },
+ {
+  "h": "e1c42a55",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Démarrage — l'application se prépare en quelques secondes.",
+  "html": "Démarrage — l'application se prépare en quelques secondes."
+ },
+ {
+  "h": "6cb6f2e4",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Écran de démarrage d'AtlasMedica 2.0",
+  "html": "Écran de démarrage d'AtlasMedica 2.0"
+ },
+ {
+  "h": "3705e3a3",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Connexion — un espace sécurisé pour chaque membre du cabinet.",
+  "html": "Connexion — un espace sécurisé pour chaque membre du cabinet."
+ },
+ {
+  "h": "83247bf4",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Écran de connexion AtlasMedica",
+  "html": "Écran de connexion AtlasMedica"
+ },
+ {
+  "h": "97a662a5",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Tableau de bord — la journée du cabinet en un coup d'œil.",
+  "html": "Tableau de bord — la journée du cabinet en un coup d'œil."
+ },
+ {
+  "h": "606db3c1",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord AtlasMedica",
+  "html": "Tableau de bord AtlasMedica"
+ },
+ {
+  "h": "4ebdb602",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Patients — la liste du cabinet, le QR du patient et ses raccourcis.",
+  "html": "Patients — la liste du cabinet, le QR du patient et ses raccourcis."
+ },
+ {
+  "h": "ccb022f7",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Liste des patients avec la barre d'information et le QR code",
+  "html": "Liste des patients avec la barre d'information et le QR code"
+ },
+ {
+  "h": "8d8912bd",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Dossier patient — antécédents, médication, constantes et dernière consultation.",
+  "html": "Dossier patient — antécédents, médication, constantes et dernière consultation."
+ },
+ {
+  "h": "5024db41",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Fiche synthétique d'un patient : antécédents, médication, constantes",
+  "html": "Fiche synthétique d'un patient : antécédents, médication, constantes"
+ },
+ {
+  "h": "afbc3f98",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Rendez-vous — planning, statuts et salle d'attente en temps réel.",
+  "html": "Rendez-vous — planning, statuts et salle d'attente en temps réel."
+ },
+ {
+  "h": "30cd9c92",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Planning des rendez-vous AtlasMedica",
+  "html": "Planning des rendez-vous AtlasMedica"
+ },
+ {
+  "h": "ee6c7659",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Consultation — motif, examen, diagnostic et suivi dans un même formulaire.",
+  "html": "Consultation — motif, examen, diagnostic et suivi dans un même formulaire."
+ },
+ {
+  "h": "9965fb39",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Formulaire de consultation AtlasMedica",
+  "html": "Formulaire de consultation AtlasMedica"
+ },
+ {
+  "h": "ef1a6684",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Ordonnance — le référentiel médicament, la posologie et l'impression.",
+  "html": "Ordonnance — le référentiel médicament, la posologie et l'impression."
+ },
+ {
+  "h": "1faff20e",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Onglet Prescriptions avec l'ordonnance du patient",
+  "html": "Onglet Prescriptions avec l'ordonnance du patient"
+ },
+ {
+  "h": "9a1d3226",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord AtlasMedica en mode clair, palette Bleu Atlas",
+  "html": "Tableau de bord AtlasMedica en mode clair, palette Bleu Atlas"
+ },
+ {
+  "h": "304c4a24",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Consultation : examen clinique, antécédents et prescriptions",
+  "html": "Consultation : examen clinique, antécédents et prescriptions"
+ },
+ {
+  "h": "c3f05b3f",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Ordonnance : médicaments, posologie et impression",
+  "html": "Ordonnance : médicaments, posologie et impression"
+ },
+ {
+  "h": "481b9227",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Dossier patient : antécédents, médication, constantes et dernière consultation",
+  "html": "Dossier patient : antécédents, médication, constantes et dernière consultation"
+ },
+ {
+  "h": "640eacbb",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Console serveur AtlasMedica : comptes du cabinet, sessions MySQL et explorateur SQL",
+  "html": "Console serveur AtlasMedica : comptes du cabinet, sessions MySQL et explorateur SQL"
+ },
+ {
+  "h": "d361cf06",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Console Admin licences AtlasMedica : émission d'une licence signée Ed25519",
+  "html": "Console Admin licences AtlasMedica : émission d'une licence signée Ed25519"
+ },
+ {
+  "h": "163ca3f4",
+  "kind": "attr:aria-label",
+  "tag": "dialog",
+  "text": "Aperçu de la capture",
+  "html": "Aperçu de la capture"
+ },
+ {
+  "h": "0be150df",
+  "kind": "attr:aria-label",
+  "tag": "button",
+  "text": "Fermer",
+  "html": "Fermer"
+ },
+ {
+  "h": "c4bf5609",
+  "kind": "title",
+  "tag": "title",
+  "text": "ATLASMEDICA 2.0 — Le logiciel médical du cabinet, du rendez-vous à l'ordonnance",
+  "html": "ATLASMEDICA 2.0 — Le logiciel médical du cabinet, du rendez-vous à l'ordonnance"
+ },
+ {
+  "h": "d9980ec6",
+  "kind": "meta:description",
+  "tag": "meta",
+  "text": "ATLASMEDICA 2.0 : dossier patient, rendez-vous, consultation, ordonnance, certificats et statistiques dans une interface claire. Conçu pour les médecins et les secrétariats. Essai gratuit 7 jours.",
+  "html": "ATLASMEDICA 2.0 : dossier patient, rendez-vous, consultation, ordonnance, certificats et statistiques dans une interface claire. Conçu pour les médecins et les secrétariats. Essai gratuit 7 jours."
+ },
+ {
+  "h": "e9d04f7d",
+  "kind": "meta:og:title",
+  "tag": "meta",
+  "text": "ATLASMEDICA 2.0 — Le logiciel médical du cabinet",
+  "html": "ATLASMEDICA 2.0 — Le logiciel médical du cabinet"
+ },
+ {
+  "h": "89e0e538",
+  "kind": "meta:og:description",
+  "tag": "meta",
+  "text": "Du démarrage à l'ordonnance : une interface apaisée pour le médecin et le secrétariat. Version 2.0 disponible.",
+  "html": "Du démarrage à l'ordonnance : une interface apaisée pour le médecin et le secrétariat. Version 2.0 disponible."
+ },
+ {
+  "h": "f346b72a",
+  "kind": "text",
+  "tag": "span",
+  "text": "Volet 2 sur 3",
+  "html": "<span class=\"badge-dot\"></span> Volet 2 sur 3"
+ },
+ {
+  "h": "f2b9a96c",
+  "kind": "text",
+  "tag": "h1",
+  "text": "AtlasClinic, la clinique entière dans un seul dossier.",
+  "html": "AtlasClinic, <span class=\"grad-text\">la clinique entière</span> dans un seul dossier."
+ },
+ {
+  "h": "bd095527",
+  "kind": "text",
+  "tag": "p",
+  "text": "Plateforme de gestion d'une clinique multidisciplinaire : dossier patient unique, consultations par spécialité, secrétariat, pharmacie, laboratoire, facturation, ressources humaines et pilotage.",
+  "html": "Plateforme de gestion d'une clinique multidisciplinaire : dossier patient unique, consultations par spécialité, secrétariat, pharmacie, laboratoire, facturation, ressources humaines et pilotage."
+ },
+ {
+  "h": "56417375",
+  "kind": "text",
+  "tag": "span",
+  "text": "AtlasClinic — Tableau de bord",
+  "html": "AtlasClinic — Tableau de bord"
+ },
+ {
+  "h": "1a7c6c18",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Tout le parcours de soin, sans rupture",
+  "html": "Tout le parcours de soin, <span class=\"grad-text\">sans rupture</span>"
+ },
+ {
+  "h": "5042b200",
+  "kind": "text",
+  "tag": "p",
+  "text": "Une seule fiche patient, depuis l'accueil jusqu'à la facturation, avec les services de la clinique.",
+  "html": "Une seule fiche patient, depuis l'accueil jusqu'à la facturation, avec les services de la clinique."
+ },
+ {
+  "h": "3ebab6d8",
+  "kind": "text",
+  "tag": "div",
+  "text": "Dossier patient uniqueAntécédents, épisodes, documents et consultations dans une même fiche.",
+  "html": "<b>Dossier patient unique</b>Antécédents, épisodes, documents et consultations dans une même fiche."
+ },
+ {
+  "h": "54a78618",
+  "kind": "text",
+  "tag": "div",
+  "text": "Consultations par spécialitéComptes rendus, actes et suivi pour chaque discipline.",
+  "html": "<b>Consultations par spécialité</b>Comptes rendus, actes et suivi pour chaque discipline."
+ },
+ {
+  "h": "9e540d06",
+  "kind": "text",
+  "tag": "div",
+  "text": "Accueil et planningTickets, file d'attente, rendez-vous, salles et gardes.",
+  "html": "<b>Accueil et planning</b>Tickets, file d'attente, rendez-vous, salles et gardes."
+ },
+ {
+  "h": "86011882",
+  "kind": "text",
+  "tag": "div",
+  "text": "Pharmacie et laboratoireStocks, demandes et résultats reliés au dossier.",
+  "html": "<b>Pharmacie et laboratoire</b>Stocks, demandes et résultats reliés au dossier."
+ },
+ {
+  "h": "116860f6",
+  "kind": "text",
+  "tag": "div",
+  "text": "FacturationFactures, encaissements, assurances et caisse.",
+  "html": "<b>Facturation</b>Factures, encaissements, assurances et caisse."
+ },
+ {
+  "h": "89ac4e78",
+  "kind": "text",
+  "tag": "div",
+  "text": "AdministrationComptes, rôles, modules actifs et journal d'audit.",
+  "html": "<b>Administration</b>Comptes, rôles, modules actifs et journal d'audit."
+ },
+ {
+  "h": "cdd2f017",
+  "kind": "text",
+  "tag": "span",
+  "text": "Écrans réels",
+  "html": "Écrans réels"
+ },
+ {
+  "h": "734c5ef7",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Parcourez l'interface",
+  "html": "Parcourez <span class=\"grad-text\">l'interface</span>"
+ },
+ {
+  "h": "2be28f76",
+  "kind": "text",
+  "tag": "p",
+  "text": "Quatre vues de l'application en mode démonstration, avec des données fictives.",
+  "html": "Quatre vues de l'application en mode démonstration, avec des données fictives."
+ },
+ {
+  "h": "77f2f639",
+  "kind": "text",
+  "tag": "span",
+  "text": "01Dossiers patientsRecherche, alertes et ouverture de la fiche.",
+  "html": "<span class=\"shot-step\">01</span><span class=\"shot-text\"><b>Dossiers patients</b><small>Recherche, alertes et ouverture de la fiche.</small></span>"
+ },
+ {
+  "h": "8b1384ce",
+  "kind": "text",
+  "tag": "span",
+  "text": "02PlanningAgenda, gardes, salles et taux d'absence.",
+  "html": "<span class=\"shot-step\">02</span><span class=\"shot-text\"><b>Planning</b><small>Agenda, gardes, salles et taux d'absence.</small></span>"
+ },
+ {
+  "h": "5f42760a",
+  "kind": "text",
+  "tag": "span",
+  "text": "03ConsultationsMotifs, spécialités, médecins et statuts.",
+  "html": "<span class=\"shot-step\">03</span><span class=\"shot-text\"><b>Consultations</b><small>Motifs, spécialités, médecins et statuts.</small></span>"
+ },
+ {
+  "h": "ba336306",
+  "kind": "text",
+  "tag": "span",
+  "text": "04Tableau de bordLes modules de la clinique en un regard.",
+  "html": "<span class=\"shot-step\">04</span><span class=\"shot-text\"><b>Tableau de bord</b><small>Les modules de la clinique en un regard.</small></span>"
+ },
+ {
+  "h": "4c37f3fa",
+  "kind": "text",
+  "tag": "p",
+  "text": "Cliquez sur une capture pour l'agrandir. Données de démonstration, aucune donnée patient réelle.",
+  "html": "Cliquez sur une capture pour l'agrandir. Données de démonstration, aucune donnée patient réelle."
+ },
+ {
+  "h": "eb893899",
+  "kind": "text",
+  "tag": "span",
+  "text": "Continuer",
+  "html": "Continuer"
+ },
+ {
+  "h": "da1ec222",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Explorer les autres volets",
+  "html": "Explorer les <span class=\"grad-text\">autres volets</span>"
+ },
+ {
+  "h": "6efe9837",
+  "kind": "text",
+  "tag": "span",
+  "text": "Cabinet médicalAtlasMedicaDu rendez-vous à l'ordonnance.Ouvrir AtlasMedica →",
+  "html": "<span class=\"hub-tag\">Cabinet médical</span><strong class=\"hub-title\">AtlasMedica</strong><span class=\"hub-desc\">Du rendez-vous à l'ordonnance.</span><span class=\"hub-open\">Ouvrir AtlasMedica <span aria-hidden=\"true\">→</span></span>"
+ },
+ {
+  "h": "12ab7f53",
+  "kind": "text",
+  "tag": "span",
+  "text": "Centre de dialyseDialysemedLe suivi des échéances et des patients dialysés.Explorer Dialysemed →",
+  "html": "<span class=\"hub-tag\">Centre de dialyse</span><strong class=\"hub-title\">Dialysemed</strong><span class=\"hub-desc\">Le suivi des échéances et des patients dialysés.</span><span class=\"hub-open\">Explorer Dialysemed <span aria-hidden=\"true\">→</span></span>"
+ },
+ {
+  "h": "bb0464d1",
+  "kind": "text",
+  "tag": "p",
+  "text": "La suite logicielle ATLAS : trois volets pour trois métiers de santé.",
+  "html": "La suite logicielle ATLAS : trois volets pour trois métiers de santé."
+ },
+ {
+  "h": "253745af",
+  "kind": "text",
+  "tag": "h3",
+  "text": "Retour",
+  "html": "Retour"
+ },
+ {
+  "h": "4e387eba",
+  "kind": "text",
+  "tag": "a",
+  "text": "Accueil de la suite",
+  "html": "Accueil de la suite"
+ },
+ {
+  "h": "fcece806",
+  "kind": "text",
+  "tag": "span",
+  "text": "AtlasClinic 0.1.0",
+  "html": "AtlasClinic 0.1.0"
+ },
+ {
+  "h": "d212c2c6",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord AtlasClinic : modules, activité et indicateurs de la clinique",
+  "html": "Tableau de bord AtlasClinic : modules, activité et indicateurs de la clinique"
+ },
+ {
+  "h": "1987643f",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "AtlasClinic — dossiers patients en mode démonstration",
+  "html": "AtlasClinic — dossiers patients en mode démonstration"
+ },
+ {
+  "h": "4163d3ed",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Liste des dossiers patients AtlasClinic",
+  "html": "Liste des dossiers patients AtlasClinic"
+ },
+ {
+  "h": "dc1f2b77",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "AtlasClinic — planning des rendez-vous",
+  "html": "AtlasClinic — planning des rendez-vous"
+ },
+ {
+  "h": "0515acd9",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Planning des rendez-vous AtlasClinic",
+  "html": "Planning des rendez-vous AtlasClinic"
+ },
+ {
+  "h": "12f25f9b",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "AtlasClinic — consultations récentes",
+  "html": "AtlasClinic — consultations récentes"
+ },
+ {
+  "h": "9154343f",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Liste des consultations AtlasClinic",
+  "html": "Liste des consultations AtlasClinic"
+ },
+ {
+  "h": "1be5956e",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "AtlasClinic — tableau de bord",
+  "html": "AtlasClinic — tableau de bord"
+ },
+ {
+  "h": "c1a492b2",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord AtlasClinic",
+  "html": "Tableau de bord AtlasClinic"
+ },
+ {
+  "h": "a2c933c2",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord Dialysemed",
+  "html": "Tableau de bord Dialysemed"
+ },
+ {
+  "h": "e70d865e",
+  "kind": "title",
+  "tag": "title",
+  "text": "AtlasClinic — La clinique multidisciplinaire",
+  "html": "AtlasClinic — La clinique multidisciplinaire"
+ },
+ {
+  "h": "500c8bb0",
+  "kind": "meta:description",
+  "tag": "meta",
+  "text": "AtlasClinic : dossier patient unique, consultations par spécialité, secrétariat, planning, pharmacie, laboratoire, facturation et pilotage.",
+  "html": "AtlasClinic : dossier patient unique, consultations par spécialité, secrétariat, planning, pharmacie, laboratoire, facturation et pilotage."
+ },
+ {
+  "h": "0db4bc5f",
+  "kind": "meta:og:title",
+  "tag": "meta",
+  "text": "AtlasClinic — La clinique multidisciplinaire",
+  "html": "AtlasClinic — La clinique multidisciplinaire"
+ },
+ {
+  "h": "a8a9ec53",
+  "kind": "text",
+  "tag": "span",
+  "text": "Volet 3 sur 3",
+  "html": "<span class=\"badge-dot\"></span> Volet 3 sur 3"
+ },
+ {
+  "h": "b9f75a94",
+  "kind": "text",
+  "tag": "h1",
+  "text": "Dialysemed, le suivi de dialyse sans tableur.",
+  "html": "Dialysemed, <span class=\"grad-text\">le suivi de dialyse</span> sans tableur."
+ },
+ {
+  "h": "c521d44c",
+  "kind": "text",
+  "tag": "p",
+  "text": "Une interface française pour le suivi des patients dialysés : recherche, filtres, échéances, stratification et dose d'Unalpha. Raccordez une tablette au poste de dialyse pour la saisie au chevet, exportez vos données en CSV et préparez la facturation en un clic.",
+  "html": "Une interface française pour le suivi des patients dialysés : recherche, filtres, échéances, stratification et dose d'Unalpha. Raccordez une tablette au poste de dialyse pour la saisie au chevet, exportez vos données en CSV et préparez la facturation en un clic."
+ },
+ {
+  "h": "843c2b03",
+  "kind": "text",
+  "tag": "span",
+  "text": "Dialysemed — Tableau de bord",
+  "html": "Dialysemed — Tableau de bord"
+ },
+ {
+  "h": "5dda456f",
+  "kind": "text",
+  "tag": "span",
+  "text": "Fonctions",
+  "html": "Fonctions"
+ },
+ {
+  "h": "c08332bf",
+  "kind": "text",
+  "tag": "h2",
+  "text": "L'essentiel du suivi, en un regard",
+  "html": "L'essentiel du suivi, <span class=\"grad-text\">en un regard</span>"
+ },
+ {
+  "h": "e33a6856",
+  "kind": "text",
+  "tag": "p",
+  "text": "Une lecture rapide des échéances et de l'état de chaque patient, avant d'ouvrir un dossier.",
+  "html": "Une lecture rapide des échéances et de l'état de chaque patient, avant d'ouvrir un dossier."
+ },
+ {
+  "h": "36d0effd",
+  "kind": "text",
+  "tag": "div",
+  "text": "Recherche et filtresRecherche par nom, filtres par groupe DMJ / SLM et par niveau.",
+  "html": "<b>Recherche et filtres</b>Recherche par nom, filtres par groupe DMJ / SLM et par niveau."
+ },
+ {
+  "h": "53ffdc83",
+  "kind": "text",
+  "tag": "div",
+  "text": "ÉchéancesJours restants pour la sérologie et l'échodoppler.",
+  "html": "<b>Échéances</b>Jours restants pour la sérologie et l'échodoppler."
+ },
+ {
+  "h": "d809aaed",
+  "kind": "text",
+  "tag": "div",
+  "text": "StratificationÀ jour, à renouveler, expiré ou non renseigné.",
+  "html": "<b>Stratification</b>À jour, à renouveler, expiré ou non renseigné."
+ },
+ {
+  "h": "7203e3f6",
+  "kind": "text",
+  "tag": "div",
+  "text": "Données exportablesExport CSV des séances et bilans, prêt pour vos rapports.",
+  "html": "<b>Données exportables</b>Export CSV des séances et bilans, prêt pour vos rapports."
+ },
+ {
+  "h": "90b2c805",
+  "kind": "text",
+  "tag": "div",
+  "text": "Facturation en un clicGénérez la facturation à partir des séances enregistrées, sans ressaisie.",
+  "html": "<b>Facturation en un clic</b>Générez la facturation à partir des séances enregistrées, sans ressaisie."
+ },
+ {
+  "h": "325874a4",
+  "kind": "text",
+  "tag": "div",
+  "text": "Tablette au poste de dialyseSaisie au chevet des constantes, tensions, incidents et observations, synchronisée avec le dossier.",
+  "html": "<b>Tablette au poste de dialyse</b>Saisie au chevet des constantes, tensions, incidents et observations, synchronisée avec le dossier."
+ },
+ {
+  "h": "9647266f",
+  "kind": "text",
+  "tag": "p",
+  "text": "Quatre vues de l'application, avec des enregistrements de démonstration clairement identifiés.",
+  "html": "Quatre vues de l'application, avec des enregistrements de démonstration clairement identifiés."
+ },
+ {
+  "h": "f1b1ab2a",
+  "kind": "text",
+  "tag": "span",
+  "text": "01ConnexionAccès contrôlé par la base SQLite locale, avant toute donnée.",
+  "html": "<span class=\"shot-step\">01</span><span class=\"shot-text\"><b>Connexion</b><small>Accès contrôlé par la base SQLite locale, avant toute donnée.</small></span>"
+ },
+ {
+  "h": "fb84ad2e",
+  "kind": "text",
+  "tag": "span",
+  "text": "02Tableau de bordCompteurs, recherche, groupes et liste des patients.",
+  "html": "<span class=\"shot-step\">02</span><span class=\"shot-text\"><b>Tableau de bord</b><small>Compteurs, recherche, groupes et liste des patients.</small></span>"
+ },
+ {
+  "h": "c756f19b",
+  "kind": "text",
+  "tag": "span",
+  "text": "03Suivi cibléFiltrer pour préparer les renouvellements.",
+  "html": "<span class=\"shot-step\">03</span><span class=\"shot-text\"><b>Suivi ciblé</b><small>Filtrer pour préparer les renouvellements.</small></span>"
+ },
+ {
+  "h": "b5ba988a",
+  "kind": "text",
+  "tag": "span",
+  "text": "04Mode sombreLe même accès, adapté aux longues sessions.",
+  "html": "<span class=\"shot-step\">04</span><span class=\"shot-text\"><b>Mode sombre</b><small>Le même accès, adapté aux longues sessions.</small></span>"
+ },
+ {
+  "h": "cfaab898",
+  "kind": "text",
+  "tag": "p",
+  "text": "Cliquez sur une capture pour l'agrandir. Captures de la version Rust/Tauri. Enregistrements fictifs de démonstration, aucune donnée patient réelle.",
+  "html": "Cliquez sur une capture pour l'agrandir. Captures de la version Rust/Tauri. Enregistrements fictifs de démonstration, aucune donnée patient réelle."
+ },
+ {
+  "h": "aa465bdc",
+  "kind": "text",
+  "tag": "span",
+  "text": "Clinique multidisciplinaireAtlasClinicDossier unique, spécialités et centres de soins.Explorer AtlasClinic →",
+  "html": "<span class=\"hub-tag\">Clinique multidisciplinaire</span><strong class=\"hub-title\">AtlasClinic</strong><span class=\"hub-desc\">Dossier unique, spécialités et centres de soins.</span><span class=\"hub-open\">Explorer AtlasClinic <span aria-hidden=\"true\">→</span></span>"
+ },
+ {
+  "h": "aee1000b",
+  "kind": "text",
+  "tag": "span",
+  "text": "Dialysemed 0.1.0 — en cours",
+  "html": "Dialysemed 0.1.0 — en cours"
+ },
+ {
+  "h": "2fe51f7d",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord Dialysemed : patients, groupes et échéances",
+  "html": "Tableau de bord Dialysemed : patients, groupes et échéances"
+ },
+ {
+  "h": "a5a711fc",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Dialysemed — connexion, base SQLite locale",
+  "html": "Dialysemed — connexion, base SQLite locale"
+ },
+ {
+  "h": "16a2ffe6",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Écran de connexion Dialysemed, version Rust/Tauri, base SQLite locale",
+  "html": "Écran de connexion Dialysemed, version Rust/Tauri, base SQLite locale"
+ },
+ {
+  "h": "c77de85f",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Dialysemed — tableau de bord, thème clair",
+  "html": "Dialysemed — tableau de bord, thème clair"
+ },
+ {
+  "h": "a4ae7f52",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord Dialysemed en thème clair",
+  "html": "Tableau de bord Dialysemed en thème clair"
+ },
+ {
+  "h": "855104a8",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Dialysemed — filtre sur les patients expirés",
+  "html": "Dialysemed — filtre sur les patients expirés"
+ },
+ {
+  "h": "7e44b215",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Suivi Dialysemed avec filtre sur les échéances expirées",
+  "html": "Suivi Dialysemed avec filtre sur les échéances expirées"
+ },
+ {
+  "h": "9dabfb73",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Dialysemed — connexion, thème sombre",
+  "html": "Dialysemed — connexion, thème sombre"
+ },
+ {
+  "h": "aaf13500",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Écran de connexion Dialysemed en thème sombre",
+  "html": "Écran de connexion Dialysemed en thème sombre"
+ },
+ {
+  "h": "57b1d492",
+  "kind": "title",
+  "tag": "title",
+  "text": "Dialysemed — Suivi de dialyse",
+  "html": "Dialysemed — Suivi de dialyse"
+ },
+ {
+  "h": "f6a3d079",
+  "kind": "meta:description",
+  "tag": "meta",
+  "text": "Dialysemed : suivi des patients dialysés, échéances de sérologie et d'échodoppler, filtres, stratification et dose d'Unalpha dans une interface française.",
+  "html": "Dialysemed : suivi des patients dialysés, échéances de sérologie et d'échodoppler, filtres, stratification et dose d'Unalpha dans une interface française."
+ },
+ {
+  "h": "a1ced041",
+  "kind": "meta:og:title",
+  "tag": "meta",
+  "text": "Dialysemed — Suivi de dialyse",
+  "html": "Dialysemed — Suivi de dialyse"
+ }
+]
