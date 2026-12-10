@@ -1148,11 +1148,11 @@
   "html": "Un second poste, <span class=\"grad-text\">relié au cabinet</span>"
  },
  {
-  "h": "00a6ebc0",
+  "h": "96f93eed",
   "kind": "text",
   "tag": "p",
-  "text": "AtlasMedica Secrétaire est une application à part entière, installée sur l'ordinateur de l'accueil. Elle se connecte au poste du médecin par le réseau local, partage les mêmes patients et ne stocke aucune donnée sur son propre disque.",
-  "html": "AtlasMedica Secrétaire est une application à part entière, installée sur l'ordinateur de l'accueil. Elle se connecte au poste du médecin par le réseau local, partage les mêmes patients et ne stocke aucune donnée sur son propre disque."
+  "text": "AtlasMedica Secrétaire est une application à part entière, installée sur l'ordinateur de l'accueil. Elle se connecte au poste du médecin par le réseau local, partage les mêmes patients et ne stocke aucune donnée sur son propre disque. Le binaire Secrétaire est vendu avec toutes les éditions, BASE comprise.",
+  "html": "AtlasMedica Secrétaire est une application à part entière, installée sur l'ordinateur de l'accueil. Elle se connecte au poste du médecin par le réseau local, partage les mêmes patients et ne stocke aucune donnée sur son propre disque. Le binaire Secrétaire est vendu avec toutes les éditions, BASE comprise."
  },
  {
   "h": "049e1380",
@@ -1449,11 +1449,11 @@
   "html": "Trois offres, <span class=\"grad-text\">un choix simple</span>"
  },
  {
-  "h": "d9efc8f7",
+  "h": "b6db75dc",
   "kind": "text",
   "tag": "p",
-  "text": "Une seule question : combien de personnes travaillent au cabinet ? Le mensuel est sans engagement ; la licence à vie existe pour ceux qui préfèrent payer une fois.",
-  "html": "Une seule question : combien de personnes travaillent au cabinet ? Le mensuel est sans engagement ; la licence à vie existe pour ceux qui préfèrent payer une fois."
+  "text": "Une seule question : combien de personnes travaillent au cabinet ? Trois éditions, un paiement unique, et le poste Secrétaire inclus dans chacune d'elles.",
+  "html": "Une seule question : combien de personnes travaillent au cabinet ? Trois éditions, un paiement unique, et le poste Secrétaire inclus dans chacune d'elles."
  },
  {
   "h": "64dbd28d",
@@ -1491,11 +1491,18 @@
   "html": "Le cabinet individuel"
  },
  {
-  "h": "e592abb9",
+  "h": "76dff433",
   "kind": "text",
   "tag": "small",
-  "text": "Sur devis",
-  "html": "Sur devis"
+  "text": "DA",
+  "html": "DA"
+ },
+ {
+  "h": "cbf05bea",
+  "kind": "text",
+  "tag": "li",
+  "text": "Poste Secrétaire inclus",
+  "html": "Poste Secrétaire inclus"
  },
  {
   "h": "47f60c00",
@@ -1561,25 +1568,11 @@
   "html": "Le cabinet avec secrétariat"
  },
  {
-  "h": "afe99b44",
-  "kind": "text",
-  "tag": "small",
-  "text": "DA / mois",
-  "html": "DA / mois"
- },
- {
   "h": "a09e2f95",
   "kind": "text",
   "tag": "li",
   "text": "Tout BASE",
   "html": "Tout BASE"
- },
- {
-  "h": "f72300d8",
-  "kind": "text",
-  "tag": "li",
-  "text": "Poste secrétaire compatible",
-  "html": "Poste secrétaire compatible"
  },
  {
   "h": "19121a83",
@@ -1631,6 +1624,13 @@
   "html": "La clinique, plusieurs postes"
  },
  {
+  "h": "733830a8",
+  "kind": "text",
+  "tag": "small",
+  "text": "DA · à vie",
+  "html": "DA · à vie"
+ },
+ {
   "h": "f4623ec8",
   "kind": "text",
   "tag": "li",
@@ -1678,34 +1678,6 @@
   "tag": "a",
   "text": "Choisir FULL OPTION",
   "html": "Choisir FULL OPTION"
- },
- {
-  "h": "e2f66eba",
-  "kind": "text",
-  "tag": "span",
-  "text": "Paiement unique",
-  "html": "Paiement unique"
- },
- {
-  "h": "5f31dc47",
-  "kind": "text",
-  "tag": "h3",
-  "text": "Licence à vie — 100 000 DA",
-  "html": "Licence à vie — 100 000 DA"
- },
- {
-  "h": "59d940ec",
-  "kind": "text",
-  "tag": "p",
-  "text": "Tout FULL OPTION, sans abonnement : mises à jour à vie, migration des données et assistance prioritaire.",
-  "html": "Tout FULL OPTION, sans abonnement : mises à jour à vie, migration des données et assistance prioritaire."
- },
- {
-  "h": "fea7e949",
-  "kind": "text",
-  "tag": "a",
-  "text": "Choisir la licence à vie",
-  "html": "Choisir la licence à vie"
  },
  {
   "h": "a1c22090",
@@ -1785,11 +1757,11 @@
   "html": "Quelle est la différence entre les éditions Médecin et Secrétaire ?"
  },
  {
-  "h": "b474facf",
+  "h": "bc26c956",
   "kind": "text",
   "tag": "p",
-  "text": "Les deux partagent les mêmes données. L'édition Médecin ouvre la consultation, les ordonnances et les statistiques ; l'édition Secrétaire se concentre sur l'accueil, les rendez-vous et les paiements.",
-  "html": "Les deux partagent les mêmes données. L'édition Médecin ouvre la consultation, les ordonnances et les statistiques ; l'édition Secrétaire se concentre sur l'accueil, les rendez-vous et les paiements."
+  "text": "Les deux partagent les mêmes données. L'édition Médecin ouvre la consultation, les ordonnances et les statistiques ; l'édition Secrétaire se concentre sur l'accueil, les rendez-vous et les paiements. Le binaire Secrétaire est inclus dans les trois offres, BASE comprise.",
+  "html": "Les deux partagent les mêmes données. L'édition Médecin ouvre la consultation, les ordonnances et les statistiques ; l'édition Secrétaire se concentre sur l'accueil, les rendez-vous et les paiements. Le binaire Secrétaire est inclus dans les trois offres, BASE comprise."
  },
  {
   "h": "2c2c0db0",

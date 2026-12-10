@@ -102,7 +102,6 @@ f26c5b9a	Patient check-in and record creation
 46756750	Discover the edition
 f7c1c756	Secretary workstation
 1f17b7cb	A second workstation, <span class="grad-text">linked to the practice</span>
-00a6ebc0	AtlasMedica Secretary is a full application, installed on the reception computer. It connects to the doctor's workstation over the local network, shares the same patients and stores no data on its own disk.
 049e1380	The doctor starts pairing
 0366285e	In Settings → Connection, they start listening. A 6-digit code appears: valid for 5 minutes, single use and renewed automatically.
 94ad6df2	The secretary joins the practice
@@ -145,12 +144,10 @@ da0fbac9	Ed25519-signed licences, verified by the application
 34a04b7f	Private key kept off the consultation workstation
 95380379	Pricing
 d72d2600	Three plans, <span class="grad-text">one simple choice</span>
-d9efc8f7	One question: how many people work in the practice? Monthly plans have no commitment; the lifetime licence is for those who prefer to pay once.
 64dbd28d	<span class="offer-step">1</span><b>You work alone</b><span>BASE</span>
 6def2728	<span class="offer-step">2</span><b>You have a reception desk</b><span>EXTRA</span>
 0870239c	<span class="offer-step">3</span><b>Several practitioners</b><span>FULL OPTION</span>
 5911435c	The individual practice
-e592abb9	On quotation
 47f60c00	Patients &amp; consultations
 e0ee01f9	Appointments &amp; calendar
 8fa49138	Simple prescriptions
@@ -159,9 +156,7 @@ bcd1605a	Fees &amp; payments
 5818ef0e	Choose BASE
 ef7bdfc5	Recommended
 8799b8f9	The practice with a reception desk
-afe99b44	DZD / month
 a09e2f95	Everything in BASE
-f72300d8	Secretary workstation supported
 19121a83	Certificates &amp; clinical scores
 043083d5	Drug reference and INN prescriptions
 5fc0206b	Patient QR, waiting list, statistics
@@ -175,10 +170,6 @@ d459b596	Multi-user &amp; roles
 f58149a1	Advanced financial statistics
 36c36906	24/7 support + 2-day training
 4cb5d661	Choose FULL OPTION
-e2f66eba	One-time payment
-5f31dc47	Lifetime licence — 100,000 DZD
-59d940ec	Everything in FULL OPTION, no subscription: lifetime updates, data migration and priority support.
-fea7e949	Choose the lifetime licence
 a1c22090	Website, domain, on-site training or a custom project: <a href="#contact">request a quote</a>.
 d19c9bf3	Try ATLASMEDICA 2.0 for 7 days
 6c024d22	All FULL OPTION features, no commitment and no credit card.
@@ -189,7 +180,6 @@ efacfaab	Where is my data stored?
 704d9adc	Is there a trial period?
 2a09dd2f	Yes, 7 free days with all FULL OPTION features, no credit card. Your data is kept if you subscribe.
 142a807d	What is the difference between the Doctor and Secretary editions?
-b474facf	Both share the same data. The Doctor edition opens consultations, prescriptions and statistics; the Secretary edition focuses on reception, appointments and payments.
 2c2c0db0	Does the application fit my screen?
 a2a90c60	Yes. The window sizes itself to the usable screen area and accounts for Windows scaling. Version 2.0 fixes overflow on 1366×768 and 1024×768 screens.
 66f3b8f0	Does AI replace my judgement?
@@ -231,3 +221,9 @@ c4bf5609	ATLASMEDICA 2.0 — The practice's medical software, from appointment t
 d9980ec6	ATLASMEDICA 2.0: patient records, appointments, consultations, prescriptions, certificates and statistics in a clear interface. Designed for doctors and secretarial staff. Free 7-day trial.
 e9d04f7d	ATLASMEDICA 2.0 — The practice's medical software
 89e0e538	From start-up to prescription: a calmer interface for the doctor and the reception desk. Version 2.0 available.
+96f93eed	AtlasMedica Secrétaire is a full application, installed on the reception computer. It connects to the doctor's workstation over the local network, shares the same patients and stores no data on its own disk. The Secretary binary ships with every edition, including BASE.
+b6db75dc	One question: how many people work in the practice? Three editions, a one-time payment, and the Secretary workstation included in each.
+76dff433	DZD
+cbf05bea	Secretary workstation included
+733830a8	DZD · lifetime
+bc26c956	Both share the same data. The Doctor edition opens consultations, prescriptions and statistics; the Secretary edition focuses on reception, appointments and payments. The Secretary binary is included in all three offers, including BASE.
