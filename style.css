@@ -429,6 +429,7 @@ button { font: inherit; color: inherit; }
 }
 .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 1.1rem; align-items: stretch; }
 .price-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1000px; margin-inline: auto; }
+.price-grid--one { grid-template-columns: minmax(0, 420px); justify-content: center; }
 .lifetime-band {
   display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
   margin-top: 1.1rem; padding: 1.5rem 1.8rem;

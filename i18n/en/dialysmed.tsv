@@ -11,11 +11,17 @@ d809aaed	<b>Stratification</b>Up to date, to renew, expired or not filled in.
 7203e3f6	<b>Exportable data</b>CSV export of sessions and assessments, ready for your reports.
 90b2c805	<b>One-click billing</b>Generate billing from recorded sessions, with no re-entry.
 325874a4	<b>Tablet at the dialysis station</b>Bedside entry of vitals, blood pressure, incidents and observations, synchronised with the record.
-9647266f	Four views of the application, with clearly identified demo records.
+adb4d05d	Six views of the application, with clearly identified demo records.
 f1b1ab2a	<span class="shot-step">01</span><span class="shot-text"><b>Sign-in</b><small>Access controlled by the local SQLite database, before any data.</small></span>
 fb84ad2e	<span class="shot-step">02</span><span class="shot-text"><b>Dashboard</b><small>Counters, search, groups and patient list.</small></span>
 c756f19b	<span class="shot-step">03</span><span class="shot-text"><b>Targeted follow-up</b><small>Filter to prepare renewals.</small></span>
 b5ba988a	<span class="shot-step">04</span><span class="shot-text"><b>Dark mode</b><small>The same access, suited to long sessions.</small></span>
+dcd0812c	Dialysemed — dashboard, dark theme
+e44ffca7	Dialysemed dashboard in dark theme
+b815c5de	Dialysemed — filter on expired patients, dark theme
+25c02e1f	Dialysemed follow-up in dark theme with filter on expired due dates
+7559d0b4	<span class="shot-step">05</span><span class="shot-text"><b>Dark mode</b><small>The full dashboard, readable in a dimly lit room.</small></span>
+ee967c5b	<span class="shot-step">06</span><span class="shot-text"><b>Dark mode</b><small>Targeted follow-up keeps its contrast, even at night.</small></span>
 cfaab898	Click a screenshot to enlarge it. Screenshots of the Rust/Tauri version. Fictitious demo records, no real patient data.
 aa465bdc	<span class="hub-tag">Multidisciplinary clinic</span><strong class="hub-title">AtlasClinic</strong><span class="hub-desc">Single record, specialties and care centres.</span><span class="hub-open">Explore AtlasClinic <span aria-hidden="true">→</span></span>
 aee1000b	Dialysemed 0.1.0 — in progress
@@ -40,3 +46,16 @@ cb4f3911	Screenshots of the tablet interface, populated with fictitious records.
 f22b87e0	Patient record on the Dialysemed tablet
 9dda8871	Dialysemed tablet — session of the day
 964f8686	Charting the day's session on the Dialysemed tablet
+0e0ca972	One offer only, <span class="grad-text">for life</span>
+2f3cbe2d	Dialysemed is bought once. No subscription, no hidden fees: updates and 7/7 support are included.
+1ced6a47	7/7 support
+22505011	DIALYSEMED
+4fc46971	Dialysis follow-up, from dashboard to billing
+3cfd732f	Lifetime licence, no subscription
+f4c3a0f0	7/7 support by WhatsApp and remotely
+061eaf07	Updates included
+e43e5f5e	Tablet at the dialysis station
+132217f0	CSV export and one-click billing
+272e5bd5	Guided installation
+a33e4f5a	Choose Dialysemed
+91878d74	Several stations or a custom project? <a href="#contact">Request a quote</a>.

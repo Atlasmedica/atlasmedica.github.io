@@ -1479,7 +1479,7 @@
  {
   "h": "95380379",
   "kind": "text",
-  "tag": "a",
+  "tag": "span",
   "text": "Tarifs",
   "html": "Tarifs"
  },
@@ -2499,11 +2499,11 @@
   "html": "<b>Tablette au poste de dialyse</b>Saisie au chevet des constantes, tensions, incidents et observations, synchronisée avec le dossier."
  },
  {
-  "h": "9647266f",
+  "h": "adb4d05d",
   "kind": "text",
   "tag": "p",
-  "text": "Quatre vues de l'application, avec des enregistrements de démonstration clairement identifiés.",
-  "html": "Quatre vues de l'application, avec des enregistrements de démonstration clairement identifiés."
+  "text": "Six vues de l'application, avec des enregistrements de démonstration clairement identifiés.",
+  "html": "Six vues de l'application, avec des enregistrements de démonstration clairement identifiés."
  },
  {
   "h": "f1b1ab2a",
@@ -2532,6 +2532,20 @@
   "tag": "span",
   "text": "04Mode sombreLe même accès, adapté aux longues sessions.",
   "html": "<span class=\"shot-step\">04</span><span class=\"shot-text\"><b>Mode sombre</b><small>Le même accès, adapté aux longues sessions.</small></span>"
+ },
+ {
+  "h": "7559d0b4",
+  "kind": "text",
+  "tag": "span",
+  "text": "05Mode sombreLe tableau de bord complet, lisible dans une pièce peu éclairée.",
+  "html": "<span class=\"shot-step\">05</span><span class=\"shot-text\"><b>Mode sombre</b><small>Le tableau de bord complet, lisible dans une pièce peu éclairée.</small></span>"
+ },
+ {
+  "h": "ee967c5b",
+  "kind": "text",
+  "tag": "span",
+  "text": "06Mode sombreLe suivi ciblé garde ses contrastes, même la nuit.",
+  "html": "<span class=\"shot-step\">06</span><span class=\"shot-text\"><b>Mode sombre</b><small>Le suivi ciblé garde ses contrastes, même la nuit.</small></span>"
  },
  {
   "h": "cfaab898",
@@ -2581,6 +2595,97 @@
   "tag": "span",
   "text": "Clinique multidisciplinaireAtlasClinicDossier unique, spécialités et centres de soins.Explorer AtlasClinic →",
   "html": "<span class=\"hub-tag\">Clinique multidisciplinaire</span><strong class=\"hub-title\">AtlasClinic</strong><span class=\"hub-desc\">Dossier unique, spécialités et centres de soins.</span><span class=\"hub-open\">Explorer AtlasClinic <span aria-hidden=\"true\">→</span></span>"
+ },
+ {
+  "h": "0e0ca972",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Une seule offre, à vie",
+  "html": "Une seule offre, <span class=\"grad-text\">à vie</span>"
+ },
+ {
+  "h": "2f3cbe2d",
+  "kind": "text",
+  "tag": "p",
+  "text": "Dialysemed s'achète une fois. Pas d'abonnement, pas de frais cachés : les mises à jour et l'assistance 7j/7 sont comprises.",
+  "html": "Dialysemed s'achète une fois. Pas d'abonnement, pas de frais cachés : les mises à jour et l'assistance 7j/7 sont comprises."
+ },
+ {
+  "h": "1ced6a47",
+  "kind": "text",
+  "tag": "span",
+  "text": "Assistance 7j/7",
+  "html": "Assistance 7j/7"
+ },
+ {
+  "h": "22505011",
+  "kind": "text",
+  "tag": "h3",
+  "text": "DIALYSEMED",
+  "html": "DIALYSEMED"
+ },
+ {
+  "h": "4fc46971",
+  "kind": "text",
+  "tag": "p",
+  "text": "Le suivi de dialyse, du tableau de bord à la facturation",
+  "html": "Le suivi de dialyse, du tableau de bord à la facturation"
+ },
+ {
+  "h": "3cfd732f",
+  "kind": "text",
+  "tag": "li",
+  "text": "Licence à vie, sans abonnement",
+  "html": "Licence à vie, sans abonnement"
+ },
+ {
+  "h": "f4c3a0f0",
+  "kind": "text",
+  "tag": "li",
+  "text": "Assistance 7j/7 par WhatsApp et à distance",
+  "html": "Assistance 7j/7 par WhatsApp et à distance"
+ },
+ {
+  "h": "061eaf07",
+  "kind": "text",
+  "tag": "li",
+  "text": "Mises à jour incluses",
+  "html": "Mises à jour incluses"
+ },
+ {
+  "h": "e43e5f5e",
+  "kind": "text",
+  "tag": "li",
+  "text": "Tablette au poste de dialyse",
+  "html": "Tablette au poste de dialyse"
+ },
+ {
+  "h": "132217f0",
+  "kind": "text",
+  "tag": "li",
+  "text": "Export CSV et facturation en un clic",
+  "html": "Export CSV et facturation en un clic"
+ },
+ {
+  "h": "272e5bd5",
+  "kind": "text",
+  "tag": "li",
+  "text": "Installation accompagnée",
+  "html": "Installation accompagnée"
+ },
+ {
+  "h": "a33e4f5a",
+  "kind": "text",
+  "tag": "a",
+  "text": "Choisir Dialysemed",
+  "html": "Choisir Dialysemed"
+ },
+ {
+  "h": "91878d74",
+  "kind": "text",
+  "tag": "p",
+  "text": "Plusieurs postes ou un projet sur mesure ? Demandez un devis.",
+  "html": "Plusieurs postes ou un projet sur mesure ? <a href=\"#contact\">Demandez un devis</a>."
  },
  {
   "h": "aee1000b",
@@ -2651,6 +2756,34 @@
   "tag": "img",
   "text": "Écran de connexion Dialysemed en thème sombre",
   "html": "Écran de connexion Dialysemed en thème sombre"
+ },
+ {
+  "h": "dcd0812c",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Dialysemed — tableau de bord, thème sombre",
+  "html": "Dialysemed — tableau de bord, thème sombre"
+ },
+ {
+  "h": "e44ffca7",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Tableau de bord Dialysemed en thème sombre",
+  "html": "Tableau de bord Dialysemed en thème sombre"
+ },
+ {
+  "h": "b815c5de",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Dialysemed — filtre sur les patients expirés, thème sombre",
+  "html": "Dialysemed — filtre sur les patients expirés, thème sombre"
+ },
+ {
+  "h": "25c02e1f",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Suivi Dialysemed en thème sombre, filtre sur les échéances expirées",
+  "html": "Suivi Dialysemed en thème sombre, filtre sur les échéances expirées"
  },
  {
   "h": "77bb1095",

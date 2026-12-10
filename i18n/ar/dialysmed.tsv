@@ -11,11 +11,17 @@ d809aaed	<b>التصنيف</b>محدّث، يجب التجديد، منتهٍ أ
 7203e3f6	<b>بيانات قابلة للتصدير</b>تصدير CSV للجلسات والتقييمات، جاهز لتقاريرك.
 90b2c805	<b>فوترة بنقرة واحدة</b>أنشئ الفوترة من الجلسات المسجلة، دون إعادة إدخال.
 325874a4	<b>جهاز لوحي في محطة التصفية</b>إدخال عند السرير للعلامات الحيوية، الضغط، الحوادث والملاحظات، متزامن مع الملف.
-9647266f	أربع مشاهدات للتطبيق، مع سجلات عرض محددة بوضوح.
+adb4d05d	ست واجهات من التطبيق، مع سجلات تجريبية محددة بوضوح.
 f1b1ab2a	<span class="shot-step">01</span><span class="shot-text"><b>تسجيل الدخول</b><small>وصول يتحكم فيه مخزن SQLite المحلي، قبل أي بيانات.</small></span>
 fb84ad2e	<span class="shot-step">02</span><span class="shot-text"><b>لوحة التحكم</b><small>عدادات، بحث، مجموعات وقائمة المرضى.</small></span>
 c756f19b	<span class="shot-step">03</span><span class="shot-text"><b>متابعة موجّهة</b><small>صفِّ لتحضير التجديدات.</small></span>
 b5ba988a	<span class="shot-step">04</span><span class="shot-text"><b>الوضع الداكن</b><small>الوصول نفسه، مناسب للجلسات الطويلة.</small></span>
+dcd0812c	Dialysemed — لوحة التحكم، السمة الداكنة
+e44ffca7	لوحة تحكم Dialysemed بالسمة الداكنة
+b815c5de	Dialysemed — تصفية على المرضى المنتهين، السمة الداكنة
+25c02e1f	متابعة Dialysemed بالسمة الداكنة مع تصفية على الاستحقاقات المنتهية
+7559d0b4	<span class="shot-step">05</span><span class="shot-text"><b>الوضع الداكن</b><small>لوحة التحكم الكاملة، سهلة القراءة في غرفة قليلة الإضاءة.</small></span>
+ee967c5b	<span class="shot-step">06</span><span class="shot-text"><b>الوضع الداكن</b><small>تحافظ المتابعة المستهدفة على تباينها، حتى في الليل.</small></span>
 cfaab898	انقر على لقطة لتكبيرها. لقطات من إصدار Rust/Tauri. سجلات عرض افتراضية، لا توجد أي بيانات مريض حقيقية.
 aa465bdc	<span class="hub-tag">عيادة متعددة التخصصات</span><strong class="hub-title">AtlasClinic</strong><span class="hub-desc">ملف موحّد، تخصصات ومراكز رعاية.</span><span class="hub-open">اكتشف AtlasClinic <span aria-hidden="true">←</span></span>
 aee1000b	Dialysemed 0.1.0 — قيد التطوير
@@ -40,3 +46,16 @@ cb4f3911	لقطات من واجهة الجهاز اللوحي، معبأة بس�
 f22b87e0	ملف المريض على جهاز Dialysemed اللوحي
 9dda8871	Dialysemed على الجهاز اللوحي — جلسة اليوم
 964f8686	إدخال جلسة اليوم على جهاز Dialysemed اللوحي
+0e0ca972	عرض واحد فقط، <span class="grad-text">مدى الحياة</span>
+2f3cbe2d	يُقتنى Dialysemed مرة واحدة. بلا اشتراك ولا رسوم خفية: التحديثات والدعم 7/7 مشمولة.
+1ced6a47	دعم 7/7
+22505011	DIALYSEMED
+4fc46971	متابعة غسيل الكلى، من لوحة المتابعة إلى الفوترة
+3cfd732f	رخصة مدى الحياة، بلا اشتراك
+f4c3a0f0	دعم 7/7 عبر WhatsApp وعن بُعد
+061eaf07	التحديثات مشمولة
+e43e5f5e	جهاز لوحي عند محطة الغسيل
+132217f0	تصدير CSV وفوترة بنقرة واحدة
+272e5bd5	تثبيت بمرافقة
+a33e4f5a	اختر Dialysemed
+91878d74	عدة محطات أو مشروع مخصص؟ <a href="#contact">اطلب عرض أسعار</a>.
