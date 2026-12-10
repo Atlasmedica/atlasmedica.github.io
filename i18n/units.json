@@ -1498,11 +1498,11 @@
   "html": "Une seule question : combien de personnes travaillent au cabinet ? Trois éditions, un paiement unique, et le poste Secrétaire inclus dans chacune d'elles."
  },
  {
-  "h": "64dbd28d",
+  "h": "0b9db53f",
   "kind": "text",
   "tag": "li",
-  "text": "1Vous êtes seulBASE",
-  "html": "<span class=\"offer-step\">1</span><b>Vous êtes seul</b><span>BASE</span>"
+  "text": "1BASE",
+  "html": "<span class=\"offer-step\">1</span><span>BASE</span>"
  },
  {
   "h": "6def2728",

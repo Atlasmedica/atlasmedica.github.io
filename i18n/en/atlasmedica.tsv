@@ -144,7 +144,6 @@ da0fbac9	Ed25519-signed licences, verified by the application
 34a04b7f	Private key kept off the consultation workstation
 95380379	Pricing
 d72d2600	Three plans, <span class="grad-text">one simple choice</span>
-64dbd28d	<span class="offer-step">1</span><b>You work alone</b><span>BASE</span>
 6def2728	<span class="offer-step">2</span><b>You have a reception desk</b><span>EXTRA</span>
 0870239c	<span class="offer-step">3</span><b>Several practitioners</b><span>FULL OPTION</span>
 5911435c	The individual practice
@@ -236,3 +235,4 @@ ecdab647	AtlasMedica tablet — practice home
 2424b1f2	AtlasMedica home on tablet: next appointment and the day's activity
 53336a03	AtlasMedica tablet — patient directory
 96a3b984	AtlasMedica patient directory on tablet
+0b9db53f	<span class="offer-step">1</span><span>BASE</span>
