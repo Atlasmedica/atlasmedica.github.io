@@ -692,6 +692,8 @@ html[dir="rtl"] .nav-links a::after { left: auto; right: 0; }
 html[dir="rtl"] .price li,
 html[dir="rtl"] .check-list li,
 html[dir="rtl"] .theme-points li { padding-left: 0; padding-right: 1.65rem; }
+/* Les montants restent dans l'ordre français : 10 000 DA / mois. */
+html[dir="rtl"] .price-num { direction: ltr; text-align: right; }
 html[dir="rtl"] .price li::before,
 html[dir="rtl"] .check-list li::before,
 html[dir="rtl"] .theme-points li::before { left: auto; right: 0; }
