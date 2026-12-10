@@ -227,3 +227,12 @@ b6db75dc	One question: how many people work in the practice? Three editions, a o
 cbf05bea	Secretary workstation included
 733830a8	DZD · lifetime
 bc26c956	Both share the same data. The Doctor edition opens consultations, prescriptions and statistics; the Secretary edition focuses on reception, appointments and payments. The Secretary binary is included in all three offers, including BASE.
+7be951f1	The practice, <span class="grad-text">on a touch screen</span>
+a5f6c59a	The tablet version of ATLASMEDICA gives access to the practice on a touch screen: the day's agenda, patient search, records and follow-up documents. It queries the practice's AtlasMedica server over the local network; the address is typed in manually or filled in by scanning the QR code shown on the PC. No data goes through an external service.
+610d78f1	<span class="shot-step">01</span><span class="shot-text"><b>Home</b><small>The practice's day: next appointment, activity and shortcuts.</small></span>
+a1f9b117	<span class="shot-step">02</span><span class="shot-text"><b>Patients</b><small>Touch search, filters and direct access to the record.</small></span>
+c2ad62d7	Screenshots of the application in demo mode, with fictitious records. No real patient data.
+ecdab647	AtlasMedica tablet — practice home
+2424b1f2	AtlasMedica home on tablet: next appointment and the day's activity
+53336a03	AtlasMedica tablet — patient directory
+96a3b984	AtlasMedica patient directory on tablet

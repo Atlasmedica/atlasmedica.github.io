@@ -623,6 +623,48 @@
   "html": "Tableau de bord — thème clair, palette Bleu Atlas"
  },
  {
+  "h": "5cd47f20",
+  "kind": "text",
+  "tag": "span",
+  "text": "Mode tablette",
+  "html": "Mode tablette"
+ },
+ {
+  "h": "7be951f1",
+  "kind": "text",
+  "tag": "h2",
+  "text": "Le cabinet, sur un écran tactile",
+  "html": "Le cabinet, <span class=\"grad-text\">sur un écran tactile</span>"
+ },
+ {
+  "h": "a5f6c59a",
+  "kind": "text",
+  "tag": "p",
+  "text": "La version tablette d'ATLASMEDICA donne accès au cabinet sur un écran tactile : agenda du jour, recherche des patients, dossiers et documents de suivi. Elle interroge le serveur AtlasMedica du cabinet par le réseau local ; l'adresse se saisit à la main ou se remplit en scannant le QR code affiché sur le PC. Aucune donnée ne transite par un service extérieur.",
+  "html": "La version tablette d'ATLASMEDICA donne accès au cabinet sur un écran tactile : agenda du jour, recherche des patients, dossiers et documents de suivi. Elle interroge le serveur AtlasMedica du cabinet par le réseau local ; l'adresse se saisit à la main ou se remplit en scannant le QR code affiché sur le PC. Aucune donnée ne transite par un service extérieur."
+ },
+ {
+  "h": "610d78f1",
+  "kind": "text",
+  "tag": "span",
+  "text": "01AccueilLa journée du cabinet : prochain rendez-vous, activité et raccourcis.",
+  "html": "<span class=\"shot-step\">01</span><span class=\"shot-text\"><b>Accueil</b><small>La journée du cabinet : prochain rendez-vous, activité et raccourcis.</small></span>"
+ },
+ {
+  "h": "a1f9b117",
+  "kind": "text",
+  "tag": "span",
+  "text": "02PatientsRecherche tactile, filtres et accès direct au dossier.",
+  "html": "<span class=\"shot-step\">02</span><span class=\"shot-text\"><b>Patients</b><small>Recherche tactile, filtres et accès direct au dossier.</small></span>"
+ },
+ {
+  "h": "c2ad62d7",
+  "kind": "text",
+  "tag": "p",
+  "text": "Captures de l'application en mode démonstration, avec des dossiers fictifs. Aucune donnée patient réelle.",
+  "html": "Captures de l'application en mode démonstration, avec des dossiers fictifs. Aucune donnée patient réelle."
+ },
+ {
   "h": "dce5eefd",
   "kind": "text",
   "tag": "span",
@@ -1974,6 +2016,34 @@
   "html": "Tableau de bord AtlasMedica en mode clair, palette Bleu Atlas"
  },
  {
+  "h": "ecdab647",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "AtlasMedica tablette — accueil du cabinet",
+  "html": "AtlasMedica tablette — accueil du cabinet"
+ },
+ {
+  "h": "2424b1f2",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Accueil d'AtlasMedica sur tablette : prochain rendez-vous et activité du jour",
+  "html": "Accueil d'AtlasMedica sur tablette : prochain rendez-vous et activité du jour"
+ },
+ {
+  "h": "53336a03",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "AtlasMedica tablette — répertoire patients",
+  "html": "AtlasMedica tablette — répertoire patients"
+ },
+ {
+  "h": "96a3b984",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Répertoire des patients d'AtlasMedica sur tablette",
+  "html": "Répertoire des patients d'AtlasMedica sur tablette"
+ },
+ {
   "h": "304c4a24",
   "kind": "attr:alt",
   "tag": "img",
@@ -2471,6 +2541,41 @@
   "html": "Cliquez sur une capture pour l'agrandir. Captures de la version Rust/Tauri. Enregistrements fictifs de démonstration, aucune donnée patient réelle."
  },
  {
+  "h": "863b3199",
+  "kind": "text",
+  "tag": "h2",
+  "text": "La saisie au chevet, sans ressaisie",
+  "html": "La saisie au chevet, <span class=\"grad-text\">sans ressaisie</span>"
+ },
+ {
+  "h": "06f37273",
+  "kind": "text",
+  "tag": "p",
+  "text": "Au poste de dialyse, la tablette Dialysemed reprend la fiche patient et la séance du jour : poids, tensions, anticoagulant, incidents et bilans. Chaque saisie est enregistrée localement puis synchronisée avec le PC du cabinet dès que la connexion revient. L'appairage se fait en scannant le QR code affiché sur le PC.",
+  "html": "Au poste de dialyse, la tablette Dialysemed reprend la fiche patient et la séance du jour : poids, tensions, anticoagulant, incidents et bilans. Chaque saisie est enregistrée localement puis synchronisée avec le PC du cabinet dès que la connexion revient. L'appairage se fait en scannant le QR code affiché sur le PC."
+ },
+ {
+  "h": "c91847df",
+  "kind": "text",
+  "tag": "span",
+  "text": "01Fiche patientCoordonnées, groupe et historique du patient, prêts pour la séance.",
+  "html": "<span class=\"shot-step\">01</span><span class=\"shot-text\"><b>Fiche patient</b><small>Coordonnées, groupe et historique du patient, prêts pour la séance.</small></span>"
+ },
+ {
+  "h": "58326fea",
+  "kind": "text",
+  "tag": "span",
+  "text": "02Séance du jourPoids, tensions et incidents saisis pendant la dialyse.",
+  "html": "<span class=\"shot-step\">02</span><span class=\"shot-text\"><b>Séance du jour</b><small>Poids, tensions et incidents saisis pendant la dialyse.</small></span>"
+ },
+ {
+  "h": "cb4f3911",
+  "kind": "text",
+  "tag": "p",
+  "text": "Captures de l'interface tablette, alimentée par des enregistrements fictifs. Aucune donnée patient réelle.",
+  "html": "Captures de l'interface tablette, alimentée par des enregistrements fictifs. Aucune donnée patient réelle."
+ },
+ {
   "h": "aa465bdc",
   "kind": "text",
   "tag": "span",
@@ -2546,6 +2651,34 @@
   "tag": "img",
   "text": "Écran de connexion Dialysemed en thème sombre",
   "html": "Écran de connexion Dialysemed en thème sombre"
+ },
+ {
+  "h": "77bb1095",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Dialysemed tablette — fiche patient",
+  "html": "Dialysemed tablette — fiche patient"
+ },
+ {
+  "h": "f22b87e0",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Fiche patient sur la tablette Dialysemed",
+  "html": "Fiche patient sur la tablette Dialysemed"
+ },
+ {
+  "h": "9dda8871",
+  "kind": "attr:data-caption",
+  "tag": "button",
+  "text": "Dialysemed tablette — séance du jour",
+  "html": "Dialysemed tablette — séance du jour"
+ },
+ {
+  "h": "964f8686",
+  "kind": "attr:alt",
+  "tag": "img",
+  "text": "Saisie de la séance du jour sur la tablette Dialysemed",
+  "html": "Saisie de la séance du jour sur la tablette Dialysemed"
  },
  {
   "h": "57b1d492",

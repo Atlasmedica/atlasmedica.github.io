@@ -31,3 +31,12 @@ aaf13500	Dialysemed sign-in screen in dark theme
 57b1d492	Dialysemed — Dialysis follow-up
 f6a3d079	Dialysemed: dialysis patient follow-up, serology and echo-Doppler due dates, filters, stratification and Unalpha dose in a French interface.
 a1ced041	Dialysemed — Dialysis follow-up
+863b3199	Charting at the chairside, <span class="grad-text">without retyping</span>
+06f37273	At the dialysis station, the Dialysemed tablet brings up the patient record and the day's session: weight, blood pressure, anticoagulant, incidents and labs. Each entry is saved locally, then synced with the practice PC as soon as the connection returns. Pairing is done by scanning the QR code shown on the PC.
+c91847df	<span class="shot-step">01</span><span class="shot-text"><b>Patient record</b><small>Patient details, group and history, ready for the session.</small></span>
+58326fea	<span class="shot-step">02</span><span class="shot-text"><b>Session of the day</b><small>Weight, blood pressure and incidents charted during dialysis.</small></span>
+cb4f3911	Screenshots of the tablet interface, populated with fictitious records. No real patient data.
+77bb1095	Dialysemed tablet — patient record
+f22b87e0	Patient record on the Dialysemed tablet
+9dda8871	Dialysemed tablet — session of the day
+964f8686	Charting the day's session on the Dialysemed tablet
